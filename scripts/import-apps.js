@@ -403,6 +403,8 @@ function normalizeFdroidEntry(packageName, pkg, cfg, maxScreenshots = 6) {
     sourceUrl: pageUrl,
     storeUrl: pageUrl,
     downloadUrl: (directApkUrl && isValidUrl(directApkUrl)) ? directApkUrl : null,
+    alternativeDownloadUrl: null,
+    downloadUrls: [],
     downloadPermission: 'unknown',
     contentType,
     featured: false,
@@ -494,6 +496,8 @@ function normalizeGithubEntry(repo, release, hint) {
     sourceUrl: repo?.html_url || '',
     storeUrl: repo?.html_url || '',
     downloadUrl: (apkAsset?.browser_download_url && isValidUrl(apkAsset.browser_download_url)) ? apkAsset.browser_download_url : null,
+    alternativeDownloadUrl: null,
+    downloadUrls: [],
     downloadPermission: 'unknown',
     contentType,
     featured: false,
@@ -599,6 +603,8 @@ async function fetchOfficialFeeds(cfg, settings) {
           sourceUrl: it.link,
           storeUrl: it.link,
           downloadUrl: null,
+          alternativeDownloadUrl: null,
+          downloadUrls: [],
           downloadPermission: 'unknown',
           contentType,
           featured: false,
@@ -726,6 +732,34 @@ async function main() {
   await runSource('fdroid', 'F-Droid', (cfg) => fetchFdroid(cfg, settings, args.limit));
   await runSource('github', 'GitHub', (cfg) => fetchGithub(cfg, settings));
   await runSource('officialFeeds', 'Official developer feeds', (cfg) => fetchOfficialFeeds(cfg, settings));
+
+  // Build alternative download URLs for multi-source redundancy (don't depend on single source)
+  const fdroidBySlug = new Map();
+  const githubBySlug = new Map();
+  for (const rec of (incomingBySource.get('F-Droid')?.records || [])) {
+    if (rec.downloadUrl) fdroidBySlug.set(slugify(rec.name), rec.downloadUrl);
+  }
+  for (const rec of (incomingBySource.get('GitHub')?.records || [])) {
+    if (rec.downloadUrl) githubBySlug.set(slugify(rec.name), rec.downloadUrl);
+  }
+  for (const [sourceName, data] of incomingBySource.entries()) {
+    if (!data.ok) continue;
+    for (const rec of data.records) {
+      const slug = slugify(rec.name);
+      if (sourceName === 'F-Droid' && githubBySlug.has(slug)) {
+        const alt = githubBySlug.get(slug);
+        if (alt && alt !== rec.downloadUrl) rec.alternativeDownloadUrl = alt;
+        else rec.alternativeDownloadUrl = null;
+      } else if (sourceName === 'GitHub' && fdroidBySlug.has(slug)) {
+        const alt = fdroidBySlug.get(slug);
+        if (alt && alt !== rec.downloadUrl) rec.alternativeDownloadUrl = alt;
+        else rec.alternativeDownloadUrl = null;
+      } else {
+        rec.alternativeDownloadUrl = null;
+      }
+      rec.downloadUrls = [rec.downloadUrl, rec.alternativeDownloadUrl].filter(Boolean);
+    }
+  }
 
   // Merge: if a source succeeded, replace its records; if it failed/disabled, keep existing.
   const succeededSources = new Set(

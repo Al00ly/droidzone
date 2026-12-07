@@ -397,7 +397,7 @@
         '<div class="dev">' + esc(item.developer || '') + ' · ' + esc(item.category || '') + '</div>' +
         '<div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">' +
           (item.storeUrl ? '<a class="btn ' + (item.sourceName === 'F-Droid' ? 'btn-info' : 'btn-danger') + '" href="' + esc(item.storeUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(t('officialSource')) + ' ↗</a>' : '') +
-          (item.downloadUrl ? '<a class="btn btn-primary" href="' + esc(item.downloadUrl) + '" target="_blank" rel="noopener noreferrer" download>' + esc(t('directApk')) + ' ⬇</a>' : '') +
+          ((item.downloadUrls && item.downloadUrls.length ? item.downloadUrls : (item.downloadUrl ? [item.downloadUrl] : [])).map(function(u, i){ var lbl = (item.downloadUrls && item.downloadUrls.length>1) ? t('directApk')+' '+(i+1) : t('directApk'); var isFdroid = u.indexOf('f-droid.org')!==-1; var src = isFdroid ? ' (F-Droid)' : (u.indexOf('github')!==-1 ? ' (GitHub)' : ''); return '<a class="btn btn-primary" href="'+esc(u)+'" target="_blank" rel="noopener noreferrer" download>'+esc(lbl+src)+' ⬇</a>'; }).join('')) +
           (item.sourceUrl && item.sourceUrl !== item.storeUrl ? '<a class="btn" href="' + esc(item.sourceUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(t('source')) + '</a>' : '') +
         '</div></div>' +
       '</div>' +

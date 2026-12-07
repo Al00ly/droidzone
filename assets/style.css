@@ -113,12 +113,12 @@ img { max-width: 100%; }
 }
 .card-top { display: flex; gap: 12px; align-items: flex-start; }
 .card-icon {
-  width: 56px; height: 56px; border-radius: 14px; object-fit: cover; background: var(--bg-soft);
+  width: 64px; height: 64px; border-radius: 16px; object-fit: cover; background: var(--bg-soft);
   border: 1px solid var(--border); flex-shrink: 0;
 }
 .card-icon-fallback {
-  width: 56px; height: 56px; border-radius: 14px; background: var(--accent-soft); color: var(--accent);
-  display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.4rem; flex-shrink: 0;
+  width: 64px; height: 64px; border-radius: 16px; background: var(--accent-soft); color: var(--accent);
+  display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1.61rem; flex-shrink: 0;
 }
 .card h3 { margin: 0; font-size: 1.02rem; line-height: 1.3; }
 .card h3 a { color: var(--text); }
@@ -146,7 +146,7 @@ img { max-width: 100%; }
 
 /* Detail */
 .detail-head { display: flex; gap: 18px; align-items: flex-start; flex-wrap: wrap; }
-.detail-icon { width: 96px; height: 96px; border-radius: 22px; object-fit: cover; border: 1px solid var(--border); background: var(--bg-soft); }
+.detail-icon { width: 110px; height: 110px; border-radius: 25px; object-fit: cover; border: 1px solid var(--border); background: var(--bg-soft); }
 .detail-title h1 { margin: 0 0 4px; font-size: 1.7rem; }
 .detail-title .dev { color: var(--muted); }
 .detail-body { margin-top: 18px; white-space: pre-wrap; }
@@ -206,6 +206,6 @@ img { max-width: 100%; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
 @media (max-width: 640px) {
   .search-box input { min-width: 140px; }
-  .detail-icon { width: 72px; height: 72px; }
+  .detail-icon { width: 83px; height: 83px; }
   .meta-table th { width: 130px; }
 }
