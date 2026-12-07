@@ -483,7 +483,7 @@ function normalizeGithubEntry(repo, release, hint) {
     developer: owner,
     description: stripHtml(repo?.description || ''),
     descriptionAr: '',
-    icon: isValidUrl(repo?.avatar_url) ? repo.avatar_url : '',
+    icon: isValidUrl(repo?.owner?.avatar_url) ? repo.owner.avatar_url : (isValidUrl(repo?.avatar_url) ? repo.avatar_url : ''),
     screenshots: [],
     category,
     version,
