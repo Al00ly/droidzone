@@ -3030,7 +3030,7 @@
     "descriptionAr": "Enter the flid from the url for the project you follow and download files from androidfilehost.com.",
     "icon": "https://f-droid.org/repo/icons/org.afhdownloader.11.png",
     "screenshots": [],
-    "category": "Multimedia",
+    "category": "Communication",
     "version": "0.4.6",
     "fileSize": "1.9 MB",
     "minimumAndroid": "Android 4.1 (API 16)",
@@ -4901,7 +4901,7 @@
       "https://f-droid.org/repo/eu.uwot.fabio.altcoinprices/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/eu.uwot.fabio.altcoinprices/en-US/phoneScreenshots/3.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "1.7.4",
     "fileSize": "2.1 MB",
     "minimumAndroid": "API 14",
@@ -10322,7 +10322,7 @@
       "https://f-droid.org/repo/com.gianlu.aria2app/en-GB/phoneScreenshots/5.png",
       "https://f-droid.org/repo/com.gianlu.aria2app/en-GB/phoneScreenshots/6.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "5.10.0",
     "fileSize": "26.0 MB",
     "minimumAndroid": "Android 5.0 (API 21)",
@@ -11531,7 +11531,7 @@
       "https://f-droid.org/repo/app.atrium/en-US/phoneScreenshots/5.png",
       "https://f-droid.org/repo/app.atrium/en-US/phoneScreenshots/6.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "1.12.0",
     "fileSize": "37.2 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -14398,7 +14398,7 @@
       "https://f-droid.org/repo/app.bitbag/en-US/phoneScreenshots/5.png",
       "https://f-droid.org/repo/app.bitbag/en-US/phoneScreenshots/6.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "2.1.2",
     "fileSize": "43.3 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -17235,7 +17235,7 @@
     "descriptionAr": "BiglyBT is an ad-free , fully featured open source torrent client and remote control app, optimized for phone, tablet, Chromebook, and Android TV. ★ Swarm Merging for faster torrent downloading and to repair torrents without seeds ★ v2 Torrent Support (BEP 52) ★ Tag and organize your torrents ★ Sort and grouping for large lists of torrents ★ Select which files are downloaded before starting the torrent ★ Sort and filter files in torrent ★ View progress, peers, and stats of torrents ★ Subscribe to RSS feeds ★ Use Swarm Discoveries to find related torrents ★ All the basic torrent features: Mainline DHT, Vuze DHT, UPnP, uTP, PEX, UDP Tracker, Encryption ★ Download to SD Card via SAF (Storage Access Framework) ★ Control other BiglyBT, and Transmission RPC compatible desktop torrent clients ★ Can access remotely via LAN ★ Dark or Light Theme ★ The only full torrent app for Android TV using the Leanback UI. Our source code has been in development since 2003 (under Azureus) and is GPL licensed. If you would like to join our team, visit our GitHub Source Repository - https://github.com/BiglySoftware/BiglyBT-Android If you have ideas to make torren t downloading easier and better in BiglyBT, visit our Issue Voting site - https://vote.biglybt.com/android",
     "icon": "https://f-droid.org/repo/com.biglybt.android.client/en-US/icon_ldmgJws0Hnjf9KMHZoLbs5ohTdhbKAdzeTdHFpwXLgQ=.png",
     "screenshots": [],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "1.3.4.3",
     "fileSize": "8.8 MB",
     "minimumAndroid": "Android 4.1 (API 16)",
@@ -18137,7 +18137,7 @@
       "https://f-droid.org/repo/dev.steamy.bitcointicker/en-US/phoneScreenshots/2_chart_app.png",
       "https://f-droid.org/repo/dev.steamy.bitcointicker/en-US/phoneScreenshots/3_chart_touch_inspect.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "2.7.1",
     "fileSize": "364 KB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -20179,7 +20179,7 @@
     "descriptionAr": "Monitor Bitcoin, cryptocurrencies, cryptoassets, futures and options, and trigger alarms according to user settings. 90+ exchanges and counting. Supports 2 alarm types: * Price Hit - Triggered when price crosses the alarm's upper or lower limit. * Price Change - Triggered when price changes more than X amount (in currency or percentage) in a specified time frame (e.g. 15 min). It uses a rolling time frame: price is fetched with a given update interval (e.g. 30 s) and compared with the price fetched one time frame ago (e.g. 15 min ago). Sound and vibration are configurable globally, and individually for each alarm. Lists of exchanges, pairs and alarms are fully searchable, allowing quick setup and configuration. The alarm list behaves as your ticker, where you can reorder your alarms and directly change their limits. Triggered alarms ring, displaying their status, until you turn them off. Just like an alarm clock. Alarms can also be set to snooze automatically on price retrace. Market data is retrieved directly from the exchanges via Wi-Fi or Mobile Data (if allowed). Boilr supports all available on libdynticker , as all their pairs. For a version history check the GitHub releases page .",
     "icon": "https://f-droid.org/repo/icons/mobi.boilr.boilr.9.png",
     "screenshots": [],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "0.7.0",
     "fileSize": "860 KB",
     "minimumAndroid": "API 15",
@@ -23061,7 +23061,7 @@
       "https://f-droid.org/repo/cc.kafuu.bilidownload/en-US/phoneScreenshots/PersonalActivity_2.jpg",
       "https://f-droid.org/repo/cc.kafuu.bilidownload/en-US/phoneScreenshots/PersonalActivity_3.jpg"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "2.3.8.foss",
     "fileSize": "101 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -23781,7 +23781,7 @@
       "https://apt.izzysoft.de/fdroid/repo/com.capybara.calculator/en-US/phoneScreenshots/5.jpg",
       "https://apt.izzysoft.de/fdroid/repo/com.capybara.calculator/en-US/phoneScreenshots/6.jpg"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "0.3.4",
     "fileSize": "9.4 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -23816,7 +23816,7 @@
       "https://apt.izzysoft.de/fdroid/repo/com.cyb3rg0d.calculator/en-US/phoneScreenshots/2.jpg",
       "https://apt.izzysoft.de/fdroid/repo/com.cyb3rg0d.calculator/en-US/phoneScreenshots/3.jpg"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "2.1.0",
     "fileSize": "2.7 MB",
     "minimumAndroid": "Android 4.1 (API 16)",
@@ -25454,7 +25454,7 @@
       "https://f-droid.org/repo/dev.acamol.qbit/en-US/phoneScreenshots/3_add.png",
       "https://f-droid.org/repo/dev.acamol.qbit/en-US/phoneScreenshots/3_detail.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "2.0.0",
     "fileSize": "8.3 MB",
     "minimumAndroid": "Android 9 (API 28)",
@@ -25807,7 +25807,7 @@
       "https://f-droid.org/repo/net.canvoki.carburoid/en-US/phoneScreenshots/03-Detail-Dark.png",
       "https://f-droid.org/repo/net.canvoki.carburoid/en-US/phoneScreenshots/03-gas-station-detail.png"
     ],
-    "category": "Productivity",
+    "category": "Lifestyle",
     "version": "1.6.5",
     "fileSize": "51.6 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -26445,7 +26445,7 @@
     "descriptionAr": "Cat-Printer supports some Bluetooth thermal printers of model GB01, GB02, GT01, GB03. It has cross-platform support (is also available for Linux, MacOS and Windows). The app might ask you for background location access, which you can safely deny. (Foreground) Location permission is required for scanning Bluetooth devices in newer Android system.",
     "icon": "https://apt.izzysoft.de/fdroid/repo/io.github.naitlee.catprinter/en-US/icon.png",
     "screenshots": [],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "0.6.3.0",
     "fileSize": "8.7 MB",
     "minimumAndroid": "Android 5.0 (API 21)",
@@ -27403,7 +27403,7 @@
       "https://f-droid.org/repo/org.cheeserobot.btcwidget/en-US/phoneScreenshots/02-currency-picker.png",
       "https://f-droid.org/repo/org.cheeserobot.btcwidget/en-US/phoneScreenshots/03-advanced-options.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "5.0",
     "fileSize": "153 KB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -31340,7 +31340,7 @@
       "https://f-droid.org/repo/com.cointrend/en-US/phoneScreenshots/3.jpg",
       "https://f-droid.org/repo/com.cointrend/en-US/phoneScreenshots/4.jpg"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "1.3.5",
     "fileSize": "3.9 MB",
     "minimumAndroid": "Android 6.0 (API 23)",
@@ -34219,7 +34219,7 @@
       "https://apt.izzysoft.de/fdroid/repo/rasel.neo.crushr/en-US/phoneScreenshots/4.jpg",
       "https://apt.izzysoft.de/fdroid/repo/rasel.neo.crushr/en-US/phoneScreenshots/5.jpg"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "24.07.2022",
     "fileSize": "950 KB",
     "minimumAndroid": "Android 6.0 (API 23)",
@@ -34295,7 +34295,7 @@
       "https://f-droid.org/repo/de.cloneapps.crypto_prices/en-US/phoneScreenshots/5.png",
       "https://f-droid.org/repo/de.cloneapps.crypto_prices/en-US/phoneScreenshots/6.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "1.4.1",
     "fileSize": "56.4 MB",
     "minimumAndroid": "Android 6.0 (API 23)",
@@ -34990,7 +34990,7 @@
       "https://f-droid.org/repo/de.salomax.currencies/en-US/phoneScreenshots/screen02_alt.png",
       "https://f-droid.org/repo/de.salomax.currencies/en-US/phoneScreenshots/screen03.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "1.23.0",
     "fileSize": "3.9 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -35028,7 +35028,7 @@
       "https://f-droid.org/repo/org.billthefarmer.currency/en/phoneScreenshots/p5.png",
       "https://f-droid.org/repo/org.billthefarmer.currency/en/phoneScreenshots/p6.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "1.58",
     "fileSize": "610 KB",
     "minimumAndroid": "Android 5.0 (API 21)",
@@ -35059,7 +35059,7 @@
     "descriptionAr": "💱 A simple, fast currency converter using rates from the Central Bank of Russia (CBR) or market (mid-market) rates. Available in English and Russian (follows the system language). Features: • Two rate sources — 🇷🇺 CBR and 🌐 market (mid-market) rate. • All CBR currencies, including less common ones. • \"My currency\" — a persistent home currency the summary is computed against. • Favorites: search by code, name, or country. • Convert from your currency or any other: the source currency can be switched temporarily without changing settings. • Friendly format for cheap currencies: \"100 RSD = 73 RUB\" instead of fractions. • Rates are cached and work offline between updates. • Rate summary notification with your favorite rates — it arrives as soon as the source publishes a new rate; tapping it opens the summary. Rate changes are shown next to each rate. • Rate date and last refresh time always visible. No ads, no sign-up, no personal data collection. All settings stay on your device only.",
     "icon": "https://f-droid.org/repo/net.yukh.currency/en-US/icon__6nWpl2Kpq7AnV0Bt0MF-NQWWC_mjuLDO0Bq0Vu2Dsk=.png",
     "screenshots": [],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "0.6.8",
     "fileSize": "10.9 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -35283,7 +35283,7 @@
       "https://apt.izzysoft.de/fdroid/repo/de.georgsieber.customerdb/en-US/phoneScreenshots/03.jpg",
       "https://apt.izzysoft.de/fdroid/repo/de.georgsieber.customerdb/en-US/phoneScreenshots/03.png"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "3.12.2",
     "fileSize": "7.0 MB",
     "minimumAndroid": "Android 5.0 (API 21)",
@@ -37307,7 +37307,7 @@
       "https://f-droid.org/repo/rs.in.dbase.downloader/en-US/phoneScreenshots/3.png",
       "https://f-droid.org/repo/rs.in.dbase.downloader/en-US/phoneScreenshots/4.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "1.0.15",
     "fileSize": "70.3 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -41967,7 +41967,7 @@
       "https://apt.izzysoft.de/fdroid/repo/com.bretahajek.docus/en-US/phoneScreenshots/3_en-US.jpg",
       "https://apt.izzysoft.de/fdroid/repo/com.bretahajek.docus/en-US/phoneScreenshots/4_en-US.jpg"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "1.0.6",
     "fileSize": "14.1 MB",
     "minimumAndroid": "Android 5.0 (API 21)",
@@ -42489,7 +42489,7 @@
       "https://f-droid.org/repo/com.tachibana.downloader/en-US/phoneScreenshots/s5.png",
       "https://f-droid.org/repo/com.tachibana.downloader/en-US/phoneScreenshots/s6.png"
     ],
-    "category": "Multimedia",
+    "category": "Communication",
     "version": "1.6.2",
     "fileSize": "7.4 MB",
     "minimumAndroid": "Android 4.4 (API 19)",
@@ -49292,7 +49292,7 @@
       "https://f-droid.org/repo/net.vonforst.evmap/en-US/phoneScreenshots/04_favorites.png",
       "https://f-droid.org/repo/net.vonforst.evmap/en-US/phoneScreenshots/05_filters.png"
     ],
-    "category": "Productivity",
+    "category": "Lifestyle",
     "version": "2.1.5",
     "fileSize": "139 MB",
     "minimumAndroid": "Android 6.0 (API 23)",
@@ -49403,7 +49403,7 @@
       "https://f-droid.org/repo/io.github.pitonite.exch_cx/en-US/phoneScreenshots/3.png",
       "https://f-droid.org/repo/io.github.pitonite.exch_cx/en-US/phoneScreenshots/4.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "1.4.0",
     "fileSize": "3.2 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -57239,7 +57239,7 @@
       "https://apt.izzysoft.de/fdroid/repo/com.lorenzovainigli.foodexpirationdates.foss/en-US/phoneScreenshots/05.jpg",
       "https://apt.izzysoft.de/fdroid/repo/com.lorenzovainigli.foodexpirationdates.foss/en-US/phoneScreenshots/06.jpg"
     ],
-    "category": "Tools",
+    "category": "Lifestyle",
     "version": "2.13-foss",
     "fileSize": "3.8 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -57270,7 +57270,7 @@
     "descriptionAr": "For that time when you go to the market and you buy many small packs of different weight prices and different weights you end up a bit lost. Write down the Price/Kg, the weight you are taking for each pack and this app will give you the final amount that you have to pay.",
     "icon": "https://f-droid.org/repo/icons/tmendes.com.analyticalbalancedroid.3.png",
     "screenshots": [],
-    "category": "Productivity",
+    "category": "Lifestyle",
     "version": "1.2",
     "fileSize": "793 KB",
     "minimumAndroid": "Android 5.0 (API 21)",
@@ -58610,7 +58610,7 @@
       "https://apt.izzysoft.de/fdroid/repo/org.fossify.thankyou/en-US/phoneScreenshots/5_en-US.png",
       "https://apt.izzysoft.de/fdroid/repo/org.fossify.thankyou/en-US/phoneScreenshots/6_en-US.png"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "1.4.2",
     "fileSize": "8.8 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -61388,7 +61388,7 @@
       "https://f-droid.org/repo/org.woheller69.spritpreise/en-US/phoneScreenshots/1.png",
       "https://f-droid.org/repo/org.woheller69.spritpreise/en-US/phoneScreenshots/2.png"
     ],
-    "category": "Productivity",
+    "category": "Lifestyle",
     "version": "3.2",
     "fileSize": "6.3 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -63647,7 +63647,7 @@
       "https://f-droid.org/repo/dev.glyfen.app/en-US/phoneScreenshots/4.png",
       "https://f-droid.org/repo/dev.glyfen.app/en-US/phoneScreenshots/5.png"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "1.0",
     "fileSize": "81.8 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -65403,7 +65403,7 @@
       "https://f-droid.org/repo/io.github.buerlino.gridload/en-US/phoneScreenshots/5.png",
       "https://f-droid.org/repo/io.github.buerlino.gridload/en-US/phoneScreenshots/6.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "0.14.1",
     "fileSize": "1.4 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -70445,7 +70445,7 @@
       "https://apt.izzysoft.de/fdroid/repo/com.hotstuff/en-US/phoneScreenshots/04.png",
       "https://apt.izzysoft.de/fdroid/repo/com.hotstuff/en-US/phoneScreenshots/05.jpg"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "1.1.1",
     "fileSize": "12.8 MB",
     "minimumAndroid": "Android 13 (API 33)",
@@ -73403,7 +73403,7 @@
       "https://f-droid.org/repo/com.vakarux.instadownload/en-US/phoneScreenshots/darktheme.png",
       "https://f-droid.org/repo/com.vakarux.instadownload/en-US/phoneScreenshots/lighttheme.png"
     ],
-    "category": "Multimedia",
+    "category": "Communication",
     "version": "3.1.2",
     "fileSize": "1.6 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -81587,7 +81587,7 @@
       "https://f-droid.org/repo/knightloader.halleluja.design/en-US/phoneScreenshots/4.png",
       "https://f-droid.org/repo/knightloader.halleluja.design/en-US/phoneScreenshots/5.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "2.9.10",
     "fileSize": "31.0 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -83960,7 +83960,7 @@
       "https://f-droid.org/repo/app.ladefuchs.android/en-US/phoneScreenshots/5.png",
       "https://f-droid.org/repo/app.ladefuchs.android/en-US/phoneScreenshots/6.png"
     ],
-    "category": "Productivity",
+    "category": "Lifestyle",
     "version": "4.1.1",
     "fileSize": "113 MB",
     "minimumAndroid": "Android 9 (API 28)",
@@ -86899,7 +86899,7 @@
       "https://f-droid.org/repo/org.proninyaroslav.libretorrent/en-US/phoneScreenshots/s2.png",
       "https://f-droid.org/repo/org.proninyaroslav.libretorrent/en-US/phoneScreenshots/s3.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "4.1.1",
     "fileSize": "22.7 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -89927,7 +89927,7 @@
       "https://apt.izzysoft.de/fdroid/repo/de.nilsfo.lsn/en-US/phoneScreenshots/sc3.jpg",
       "https://apt.izzysoft.de/fdroid/repo/de.nilsfo.lsn/en-US/phoneScreenshots/sc4.jpg"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "1.0.11",
     "fileSize": "4.7 MB",
     "minimumAndroid": "Android 4.2 (API 17)",
@@ -93889,7 +93889,7 @@
       "https://f-droid.org/repo/com.codesail.market_monk/en-US/phoneScreenshots/4_en-US.jpeg",
       "https://f-droid.org/repo/com.codesail.market_monk/en-US/phoneScreenshots/4_en-US.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "2.0.2",
     "fileSize": "24.5 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -95175,7 +95175,7 @@
       "https://apt.izzysoft.de/fdroid/repo/com.goodify.matrixtinz.app/en-US/phoneScreenshots/3.png",
       "https://apt.izzysoft.de/fdroid/repo/com.goodify.matrixtinz.app/en-US/phoneScreenshots/4.png"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "1.1.0",
     "fileSize": "16.4 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -97261,7 +97261,7 @@
       "https://f-droid.org/repo/com.example.mempal/en-US/phoneScreenshots/4.png",
       "https://f-droid.org/repo/com.example.mempal/en-US/phoneScreenshots/5.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "2.0",
     "fileSize": "27.4 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -103997,7 +103997,7 @@
       "https://f-droid.org/repo/org.dkf.jmule/en-US/phoneScreenshots/02.png",
       "https://f-droid.org/repo/org.dkf.jmule/en-US/phoneScreenshots/03.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "38",
     "fileSize": "5.6 MB",
     "minimumAndroid": "Android 5.0 (API 21)",
@@ -105486,7 +105486,7 @@
       "https://f-droid.org/repo/app.zornslemma.mypricelog/en-US/phoneScreenshots/4.png",
       "https://f-droid.org/repo/app.zornslemma.mypricelog/en-US/phoneScreenshots/5.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "0.3.4",
     "fileSize": "4.4 MB",
     "minimumAndroid": "Android 11 (API 30)",
@@ -105919,7 +105919,7 @@
       "https://f-droid.org/repo/com.starry.myne/en-US/phoneScreenshots/3.jpg",
       "https://f-droid.org/repo/com.starry.myne/en-US/phoneScreenshots/3.png"
     ],
-    "category": "Multimedia",
+    "category": "Productivity",
     "version": "5.1.0",
     "fileSize": "6.1 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -107832,7 +107832,7 @@
       "https://f-droid.org/repo/com.github.khanshoaib3.nerdsteam/en-US/phoneScreenshots/5.png",
       "https://f-droid.org/repo/com.github.khanshoaib3.nerdsteam/en-US/phoneScreenshots/6.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "1.0.5",
     "fileSize": "4.5 MB",
     "minimumAndroid": "Android 11 (API 30)",
@@ -114577,7 +114577,7 @@
     "screenshots": [
       "https://apt.izzysoft.de/fdroid/repo/de.yukigasai.obsidiantodowidget/en-US/phoneScreenshots/01.png"
     ],
-    "category": "Personalization",
+    "category": "Productivity",
     "version": "0.0.10",
     "fileSize": "7.2 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -115342,7 +115342,7 @@
       "https://f-droid.org/repo/threads.server/en-US/phoneScreenshots/Screenshot_20230203_182625.png",
       "https://f-droid.org/repo/threads.server/en-US/phoneScreenshots/Screenshot_20230203_182642.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "4.0.0",
     "fileSize": "2.5 MB",
     "minimumAndroid": "Android 10 (API 29)",
@@ -115620,7 +115620,7 @@
       "https://f-droid.org/repo/com.offlinecurrencyconverter.app/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/com.offlinecurrencyconverter.app/en-US/phoneScreenshots/3.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "0.8.3",
     "fileSize": "2.5 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -118699,7 +118699,7 @@
       "https://f-droid.org/repo/com.nima.openbooksdownloader/en-US/phoneScreenshots/5.png",
       "https://f-droid.org/repo/com.nima.openbooksdownloader/en-US/phoneScreenshots/6.png"
     ],
-    "category": "Multimedia",
+    "category": "Productivity",
     "version": "1.1",
     "fileSize": "9.2 MB",
     "minimumAndroid": "Android 5.0 (API 21)",
@@ -120259,7 +120259,7 @@
       "https://apt.izzysoft.de/fdroid/repo/com.ethereal.openscan/en-US/phoneScreenshots/3.jpg",
       "https://apt.izzysoft.de/fdroid/repo/com.ethereal.openscan/en-US/phoneScreenshots/3.png"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "3.1.0",
     "fileSize": "21.5 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -120735,7 +120735,7 @@
       "https://apt.izzysoft.de/fdroid/repo/com.fazziclay.opentoday/en-US/phoneScreenshots/05.jpg",
       "https://apt.izzysoft.de/fdroid/repo/com.fazziclay.opentoday/en-US/phoneScreenshots/06.jpg"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "1.3 (build 160)",
     "fileSize": "5.4 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -120770,7 +120770,7 @@
       "https://apt.izzysoft.de/fdroid/repo/net.rpdev.opentodolist/en-US/phoneScreenshots/2.jpg",
       "https://apt.izzysoft.de/fdroid/repo/net.rpdev.opentodolist/en-US/phoneScreenshots/3.jpg"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "3.52.0",
     "fileSize": "35.4 MB",
     "minimumAndroid": "Android 6.0 (API 23)",
@@ -122384,7 +122384,7 @@
       "https://apt.izzysoft.de/fdroid/repo/com.akylas.cardwallet/en-US/phoneScreenshots/3_en-US.jpg",
       "https://apt.izzysoft.de/fdroid/repo/com.akylas.cardwallet/en-US/phoneScreenshots/3_en-US.png"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "2.00.2.91",
     "fileSize": "13.4 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -122422,7 +122422,7 @@
       "https://apt.izzysoft.de/fdroid/repo/com.akylas.documentscanner/en-US/phoneScreenshots/3_en-US.jpg",
       "https://apt.izzysoft.de/fdroid/repo/com.akylas.documentscanner/en-US/phoneScreenshots/3_en-US.png"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "2.00.2.168",
     "fileSize": "12.7 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -122707,7 +122707,7 @@
       "https://apt.izzysoft.de/fdroid/repo/org.otrsc.android/en-US/phoneScreenshots/4.jpg",
       "https://apt.izzysoft.de/fdroid/repo/org.otrsc.android/en-US/phoneScreenshots/5.jpg"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "2.0",
     "fileSize": "4.3 MB",
     "minimumAndroid": "Android 5.1 (API 22)",
@@ -124463,7 +124463,7 @@
       "https://apt.izzysoft.de/fdroid/repo/com.paperknife.app/en-US/phoneScreenshots/1.jpg",
       "https://apt.izzysoft.de/fdroid/repo/com.paperknife.app/en-US/phoneScreenshots/2.jpg"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "1.1.0",
     "fileSize": "11.2 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -124862,7 +124862,7 @@
       "https://apt.izzysoft.de/fdroid/repo/org.paperwise.app/en-US/phoneScreenshots/5.jpg",
       "https://apt.izzysoft.de/fdroid/repo/org.paperwise.app/en-US/phoneScreenshots/6.jpg"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "3.0.0",
     "fileSize": "9.7 MB",
     "minimumAndroid": "Android 5.0 (API 21)",
@@ -126588,7 +126588,7 @@
       "https://apt.izzysoft.de/fdroid/repo/com.littletrickster.scanner/en-US/phoneScreenshots/01.jpg",
       "https://apt.izzysoft.de/fdroid/repo/com.littletrickster.scanner/en-US/phoneScreenshots/02.jpg"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "1.03",
     "fileSize": "14.3 MB",
     "minimumAndroid": "Android 5.0 (API 21)",
@@ -126693,7 +126693,7 @@
       "https://apt.izzysoft.de/fdroid/repo/uk.me.paraskos.pdfrenderer/en-US/phoneScreenshots/screenshot_1.png",
       "https://apt.izzysoft.de/fdroid/repo/uk.me.paraskos.pdfrenderer/en-US/phoneScreenshots/screenshot_2.png"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "1.1.6",
     "fileSize": "14.1 MB",
     "minimumAndroid": "Android 10 (API 29)",
@@ -127301,7 +127301,7 @@
       "https://apt.izzysoft.de/fdroid/repo/com.cgogolin.penandpdf/en-US/phoneScreenshots/4.png",
       "https://apt.izzysoft.de/fdroid/repo/com.cgogolin.penandpdf/en-US/phoneScreenshots/5.jpg"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "1.3.6",
     "fileSize": "6.7 MB",
     "minimumAndroid": "API 14",
@@ -131713,7 +131713,7 @@
       "https://f-droid.org/repo/me.sujanpoudel.playdeals/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/me.sujanpoudel.playdeals/en-US/phoneScreenshots/3.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "2.2.1",
     "fileSize": "3.9 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -133519,7 +133519,7 @@
       "https://f-droid.org/repo/com.polyalerts/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/com.polyalerts/en-US/phoneScreenshots/3.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "0.2.8",
     "fileSize": "1.8 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -133591,7 +133591,7 @@
       "https://f-droid.org/repo/com.streamatico.polymarketviewer/en-US/phoneScreenshots/5.png",
       "https://f-droid.org/repo/com.streamatico.polymarketviewer/en-US/tenInchScreenshots/1.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "1.45",
     "fileSize": "3.6 MB",
     "minimumAndroid": "Android 8.1 (API 27)",
@@ -135162,7 +135162,7 @@
       "https://f-droid.org/repo/net.nitratine.priceperunit/en-US/phoneScreenshots/3.png",
       "https://f-droid.org/repo/net.nitratine.priceperunit/en-US/phoneScreenshots/4.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "1.8.0",
     "fileSize": "1.0 MB",
     "minimumAndroid": "Android 5.0 (API 21)",
@@ -135197,7 +135197,7 @@
       "https://f-droid.org/repo/com.mablanco.pricegrab/en-US/phoneScreenshots/02_winner.png",
       "https://f-droid.org/repo/com.mablanco.pricegrab/en-US/phoneScreenshots/03_tie.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "0.1.13",
     "fileSize": "1.6 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -137636,7 +137636,7 @@
       "https://f-droid.org/repo/eu.hxreborn.phdp/en-US/phoneScreenshots/04_settings_appearance.png",
       "https://f-droid.org/repo/eu.hxreborn.phdp/en-US/phoneScreenshots/05_settings_appearance.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "2.11.0",
     "fileSize": "3.9 MB",
     "minimumAndroid": "Android 9 (API 28)",
@@ -137950,7 +137950,7 @@
     "descriptionAr": "In order to use the Android client make sure your the newest pyLoad Core is running on your system, accessible over the network, the ip/hostname is correct and the port forwarded if necessary. * Display current downloads * Display queue/collector * Delete/Move/Restart packages * Abort downloads * Enter Captchas for downloads * Add packages, or upload container files (DLC, CCF etc.) * Toggle download/reconnect * Edit server side settings * View account * Secure SSL connection to the Core",
     "icon": "https://f-droid.org/repo/icons/org.pyload.android.client.24.png",
     "screenshots": [],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "0.4.2",
     "fileSize": "3.0 MB",
     "minimumAndroid": "Android 5.0 (API 21)",
@@ -138062,7 +138062,7 @@
       "https://f-droid.org/repo/dev.bartuzen.qbitcontroller/en-US/phoneScreenshots/5.png",
       "https://f-droid.org/repo/dev.bartuzen.qbitcontroller/en-US/phoneScreenshots/6.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "2.2.1",
     "fileSize": "6.0 MB",
     "minimumAndroid": "Android 6.0 (API 23)",
@@ -138494,7 +138494,7 @@
       "https://apt.izzysoft.de/fdroid/repo/askanimus.qrlager/en-US/phoneScreenshots/05.png",
       "https://apt.izzysoft.de/fdroid/repo/askanimus.qrlager/en-US/phoneScreenshots/06.png"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "1.1.4",
     "fileSize": "12.4 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -139288,7 +139288,7 @@
       "https://apt.izzysoft.de/fdroid/repo/com.biohazard786.quickupi/en-US/phoneScreenshots/3.jpg",
       "https://apt.izzysoft.de/fdroid/repo/com.biohazard786.quickupi/en-US/phoneScreenshots/4.jpg"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "1.2.0",
     "fileSize": "2.0 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -141418,7 +141418,7 @@
       "https://f-droid.org/repo/com.juliencardoux.ratafuel/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/com.juliencardoux.ratafuel/en-US/phoneScreenshots/3.png"
     ],
-    "category": "Productivity",
+    "category": "Lifestyle",
     "version": "1.15.29",
     "fileSize": "45.8 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -144195,7 +144195,7 @@
       "https://f-droid.org/repo/com.reteget/en-US/phoneScreenshots/3_presets.png",
       "https://f-droid.org/repo/com.reteget/en-US/phoneScreenshots/4_edit.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "0.6.2",
     "fileSize": "268 KB",
     "minimumAndroid": "API 9",
@@ -145031,7 +145031,7 @@
       "https://f-droid.org/repo/com.mremiyum.ridmapp/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/com.mremiyum.ridmapp/en-US/phoneScreenshots/3.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "1.1.2",
     "fileSize": "66.4 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -149502,7 +149502,7 @@
       "https://apt.izzysoft.de/fdroid/repo/space.pleura.schmackofatz/en-US/phoneScreenshots/1.png",
       "https://apt.izzysoft.de/fdroid/repo/space.pleura.schmackofatz/en-US/phoneScreenshots/2.png"
     ],
-    "category": "Tools",
+    "category": "Lifestyle",
     "version": "v2.0.4",
     "fileSize": "15.6 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -150896,7 +150896,7 @@
       "https://f-droid.org/repo/com.junkfood.seal/en-US/phoneScreenshots/5.jpg",
       "https://f-droid.org/repo/com.junkfood.seal/en-US/phoneScreenshots/6.jpg"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "1.13.1-(F-Droid)",
     "fileSize": "43.1 MB",
     "minimumAndroid": "Android 5.0 (API 21)",
@@ -156545,7 +156545,7 @@
       "https://f-droid.org/repo/com.brentpanther.bitcoinwidget/en-US/phoneScreenshots/4.png",
       "https://f-droid.org/repo/com.brentpanther.bitcoinwidget/en-US/phoneScreenshots/5.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "8.8.2",
     "fileSize": "3.6 MB",
     "minimumAndroid": "Android 6.0 (API 23)",
@@ -156576,7 +156576,7 @@
     "descriptionAr": "A simple widget for viewing Decred exchange rate, as well as PoS Ticket price, mining difficulty, and more.",
     "icon": "https://f-droid.org/repo/icons/com.simpledecredwidget.3.png",
     "screenshots": [],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "3.0",
     "fileSize": "1.6 MB",
     "minimumAndroid": "Android 4.2 (API 17)",
@@ -156607,7 +156607,7 @@
     "descriptionAr": "A clean and simple Ethereum widget to show the current price from different exchanges.",
     "icon": "https://f-droid.org/repo/icons/com.brentpanther.ethereumwidget.33.png",
     "screenshots": [],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "1.4.1",
     "fileSize": "931 KB",
     "minimumAndroid": "Android 4.2 (API 17)",
@@ -156785,7 +156785,7 @@
     "descriptionAr": "A clean and simple Litecoin widget to show the current price from different exchanges.",
     "icon": "https://f-droid.org/repo/icons/com.brentpanther.litecoinwidget.23.png",
     "screenshots": [],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "1.3.1",
     "fileSize": "921 KB",
     "minimumAndroid": "Android 4.2 (API 17)",
@@ -157005,7 +157005,7 @@
       "https://apt.izzysoft.de/fdroid/repo/com.tomfong.simpleqr/en-US/phoneScreenshots/05.jpg",
       "https://apt.izzysoft.de/fdroid/repo/com.tomfong.simpleqr/en-US/phoneScreenshots/06.jpg"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "4.2.1",
     "fileSize": "7.0 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -157078,7 +157078,7 @@
       "https://f-droid.org/repo/com.willchan.simple_random_stock/en-US/phoneScreenshots/2_en-US.png",
       "https://f-droid.org/repo/com.willchan.simple_random_stock/en-US/phoneScreenshots/3_en-US.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "1.2.0",
     "fileSize": "4.1 MB",
     "minimumAndroid": "Android 4.1 (API 16)",
@@ -163631,7 +163631,7 @@
       "https://f-droid.org/repo/org.billthefarmer.specie/en/phoneScreenshots/p4.png",
       "https://f-droid.org/repo/org.billthefarmer.specie/en/phoneScreenshots/p5.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "1.14",
     "fileSize": "535 KB",
     "minimumAndroid": "Android 5.0 (API 21)",
@@ -163667,7 +163667,7 @@
       "https://apt.izzysoft.de/fdroid/repo/net.shaytech.groceries/en-US/phoneScreenshots/03-listedit.jpg",
       "https://apt.izzysoft.de/fdroid/repo/net.shaytech.groceries/en-US/phoneScreenshots/04-settings.jpg"
     ],
-    "category": "Tools",
+    "category": "Lifestyle",
     "version": "1.1.9",
     "fileSize": "7.4 MB",
     "minimumAndroid": "Android 11 (API 30)",
@@ -165044,7 +165044,7 @@
       "https://f-droid.org/repo/net.stargw.fx/en-US/phoneScreenshots/04.png",
       "https://f-droid.org/repo/net.stargw.fx/en-US/phoneScreenshots/05.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "15",
     "fileSize": "2.6 MB",
     "minimumAndroid": "Android 11 (API 30)",
@@ -166836,7 +166836,7 @@
       "https://apt.izzysoft.de/fdroid/repo/lcukerd.com.stufflist/en-US/phoneScreenshots/5.jpg",
       "https://apt.izzysoft.de/fdroid/repo/lcukerd.com.stufflist/en-US/phoneScreenshots/6.jpg"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "1.4",
     "fileSize": "3.1 MB",
     "minimumAndroid": "Android 4.4 (API 19)",
@@ -168078,7 +168078,7 @@
       "https://f-droid.org/repo/com.myAllVideoBrowser/en-US/phoneScreenshots/5.png",
       "https://f-droid.org/repo/com.myAllVideoBrowser/en-US/phoneScreenshots/6.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "0.9.2.2",
     "fileSize": "96.5 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -169623,7 +169623,7 @@
       "https://f-droid.org/repo/com.neatcode.tabgreater/en-US/phoneScreenshots/5.png",
       "https://f-droid.org/repo/com.neatcode.tabgreater/en-US/phoneScreenshots/6.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "1.3.4",
     "fileSize": "3.8 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -170059,7 +170059,7 @@
       "https://apt.izzysoft.de/fdroid/repo/org.tagspaces.mobileapp/en-US/phoneScreenshots/2.png",
       "https://apt.izzysoft.de/fdroid/repo/org.tagspaces.mobileapp/en-US/phoneScreenshots/3.png"
     ],
-    "category": "Tools",
+    "category": "Productivity",
     "version": "6.15.1",
     "fileSize": "51.3 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -170532,7 +170532,7 @@
       "https://f-droid.org/repo/de.mymiggi.tankblick/en-US/phoneScreenshots/3.png",
       "https://f-droid.org/repo/de.mymiggi.tankblick/en-US/phoneScreenshots/4.png"
     ],
-    "category": "Productivity",
+    "category": "Lifestyle",
     "version": "0.3.0",
     "fileSize": "2.0 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -170567,7 +170567,7 @@
       "https://f-droid.org/repo/app.tankste.fdroid/en-US/phoneScreenshots/2.png",
       "https://f-droid.org/repo/app.tankste.fdroid/en-US/phoneScreenshots/3.png"
     ],
-    "category": "Productivity",
+    "category": "Lifestyle",
     "version": "2.2.2",
     "fileSize": "35.6 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -173365,7 +173365,7 @@
       "https://f-droid.org/repo/threads.thor/en-US/phoneScreenshots/Screenshot_20250730_181518.png",
       "https://f-droid.org/repo/threads.thor/en-US/phoneScreenshots/Screenshot_20250730_181728.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "2.0.0",
     "fileSize": "3.2 MB",
     "minimumAndroid": "Android 10 (API 29)",
@@ -175747,7 +175747,7 @@
     "descriptionAr": "Widget that shows your stock portolio in a resizable grid. You can sort the list by drag-and-drop and the list can be exported and re-imported. Features: * Completely resizable, it will fit the number columns base on the width you set. * Scrollable, so you don't have to worry about adding more widgets * Stocks are sorted by change in percent (descending), or you can rearrange them yourself * You can set custom refresh intervals and start/end times * You can import and export your portfolio from a json or textfile * Add multiple portfolios to multiple widgets * View recent news for your tracked symbols * View graphs for your tracked symbols * Notification alerts for your followed symbols",
     "icon": "",
     "screenshots": [],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "4.1.009",
     "fileSize": "8.1 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -176540,7 +176540,7 @@
       "https://apt.izzysoft.de/fdroid/repo/com.tymwitko.toreplace/en-US/phoneScreenshots/03.jpg",
       "https://apt.izzysoft.de/fdroid/repo/com.tymwitko.toreplace/en-US/phoneScreenshots/04.jpg"
     ],
-    "category": "Personalization",
+    "category": "Productivity",
     "version": "1.1.0",
     "fileSize": "2.7 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -176654,7 +176654,7 @@
       "https://f-droid.org/repo/org.forthecommunity.torrentsdigger/en-US/phoneScreenshots/screenshot_5.jpg",
       "https://f-droid.org/repo/org.forthecommunity.torrentsdigger/en-US/phoneScreenshots/screenshot_6.jpg"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "1.3.0",
     "fileSize": "27.3 MB",
     "minimumAndroid": "Android 7.0 (API 24)",
@@ -176688,7 +176688,7 @@
       "https://f-droid.org/repo/com.torrents_csv_android/en-US/phoneScreenshots/1.png",
       "https://f-droid.org/repo/com.torrents_csv_android/en-US/phoneScreenshots/2.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "4.0.1",
     "fileSize": "1.7 MB",
     "minimumAndroid": "Android 5.0 (API 21)",
@@ -176721,7 +176721,7 @@
     "screenshots": [
       "https://f-droid.org/repo/ru.yourok.torrserve/en-US/phoneScreenshots/1.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "MatriX.146.FOSS",
     "fileSize": "10.8 MB",
     "minimumAndroid": "Android 4.1 (API 16)",
@@ -177937,7 +177937,7 @@
     "descriptionAr": "Manage the torrents on your home server or seedbox from your Android device. Transdroid connects to the torrent client you already run: * Transmission * qBittorrent (4.1+ and 5.x) * rTorrent (including ruTorrent seedboxes) * Deluge (1.3 and 2.x) Features: * View, filter, sort and manage running torrents; start, pause and remove them * Per-file progress and download priorities * Add torrents via magnet links, .torrent files, URLs, RSS feeds or Torznab search (Jackett/Prowlarr) * Labels/categories from your client, shown as filters * Optional notifications when torrents finish, and a home screen widget * Automatic discovery of torrent clients on your local network * Adaptive layout for phones, foldables and tablets Your server credentials are stored encrypted with a hardware-backed key and never leave your device. Self-signed HTTPS servers are supported by pinning their certificate. Transdroid is free software, licensed under the GNU GPL v3.",
     "icon": "https://f-droid.org/repo/org.transdroid.full/en-US/icon_Rgr8dQJDxT-SfXxkAWi7BzgK42s7Kz0bqoxuW-ytS1k=.png",
     "screenshots": [],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "3.0.0-beta3",
     "fileSize": "5.7 MB",
     "minimumAndroid": "Android 10 (API 29)",
@@ -177968,7 +177968,7 @@
     "descriptionAr": "Transdroid Torrent Search is a reusable Android application that merely provides torrent search results (links to .torrent files) from various web sources. These results are exposed via a ContentProvider that multiple Android apps can use to search for torrents while maintaining control over the search interface. See also https://f-droid.org/packages/org.transdroid.full.",
     "icon": "",
     "screenshots": [],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "4.3",
     "fileSize": "185 KB",
     "minimumAndroid": "API 14",
@@ -177999,7 +177999,7 @@
     "descriptionAr": "Allows you to manage the torrents you run on your home server or seedbox. You can add torrents, start/stop them, assign labels, view trackers and individual files, set priorities and much more! Most popular clients are supported, including uTorrent, Transmission, rTorrent, BitTorrent 6, Deluge, Vuze, Bitflu, BitComet, Qbittorrent, Ktorrent and Torrentflux-b4rt. Plus Synology, D-Link and Buffalo NAS clients. Transdrone is the little brother to Transdroid. Looking for integrated torrent search or RSS feeds? Then you might check out the full https://f-droid.org/packages/org.transdroid.full version. See also https://f-droid.org/packages/org.transdroid.search.",
     "icon": "https://f-droid.org/repo/icons/org.transdroid.lite.249.png",
     "screenshots": [],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "2.5.29",
     "fileSize": "3.5 MB",
     "minimumAndroid": "Android 5.0 (API 21)",
@@ -178704,7 +178704,7 @@
       "https://f-droid.org/repo/org.equeim.tremotesf/en-US/phoneScreenshots/5_en-US.png",
       "https://f-droid.org/repo/org.equeim.tremotesf/en-US/phoneScreenshots/6_en-US.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "2.13.1",
     "fileSize": "2.9 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -179117,7 +179117,7 @@
       "https://f-droid.org/repo/org.deluge.trireme/en-US/phoneScreenshots/3.png",
       "https://f-droid.org/repo/org.deluge.trireme/en-US/phoneScreenshots/4.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "1.5.0",
     "fileSize": "23.2 MB",
     "minimumAndroid": "Android 5.0 (API 21)",
@@ -179658,7 +179658,7 @@
     "screenshots": [
       "https://f-droid.org/repo/hu.tagsoft.ttorrent.search/en-US/phoneScreenshots/1.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "1.0.2",
     "fileSize": "1.3 MB",
     "minimumAndroid": "Android 4.1 (API 16)",
@@ -180055,7 +180055,7 @@
       "https://f-droid.org/repo/io.github.akarimarisa.tumblrdownloader/en-US/phoneScreenshots/download_en.png",
       "https://f-droid.org/repo/io.github.akarimarisa.tumblrdownloader/en-US/phoneScreenshots/downloads_en.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "1.0.8",
     "fileSize": "7.5 MB",
     "minimumAndroid": "Android 11 (API 30)",
@@ -181711,7 +181711,7 @@
       "https://f-droid.org/repo/com.github.livingwithhippos.unchained/en-US/phoneScreenshots/4.png",
       "https://f-droid.org/repo/com.github.livingwithhippos.unchained/en-US/phoneScreenshots/5.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "1.8.1",
     "fileSize": "4.3 MB",
     "minimumAndroid": "Android 8.1 (API 27)",
@@ -182705,7 +182705,7 @@
       "https://apt.izzysoft.de/fdroid/repo/unofficial.tandoor.recipes/en-US/phoneScreenshots/05.png",
       "https://apt.izzysoft.de/fdroid/repo/unofficial.tandoor.recipes/en-US/phoneScreenshots/06.png"
     ],
-    "category": "Tools",
+    "category": "Lifestyle",
     "version": "1.3.3",
     "fileSize": "9.1 MB",
     "minimumAndroid": "Android 5.0 (API 21)",
@@ -186764,7 +186764,7 @@
       "https://apt.izzysoft.de/fdroid/repo/eu.lastviking.app.vgtd/en-US/phoneScreenshots/5.jpg",
       "https://apt.izzysoft.de/fdroid/repo/eu.lastviking.app.vgtd/en-US/phoneScreenshots/6.jpg"
     ],
-    "category": "Personalization",
+    "category": "Productivity",
     "version": "1.10",
     "fileSize": "1.6 MB",
     "minimumAndroid": "API 14",
@@ -191030,7 +191030,7 @@
       "https://f-droid.org/repo/io.github.aiya000.webbyimagesdownloader/en-US/phoneScreenshots/4.png",
       "https://f-droid.org/repo/io.github.aiya000.webbyimagesdownloader/en-US/phoneScreenshots/5.png"
     ],
-    "category": "Multimedia",
+    "category": "Communication",
     "version": "0.1.1",
     "fileSize": "1.6 MB",
     "minimumAndroid": "Android 8.0 (API 26)",
@@ -196960,7 +196960,7 @@
       "https://f-droid.org/repo/com.jstephan.yarc/en-US/phoneScreenshots/5.png",
       "https://f-droid.org/repo/com.jstephan.yarc/en-US/phoneScreenshots/6.png"
     ],
-    "category": "Productivity",
+    "category": "Tools",
     "version": "1.2",
     "fileSize": "3.5 MB",
     "minimumAndroid": "Android 5.0 (API 21)",
@@ -197849,7 +197849,7 @@
       "https://f-droid.org/repo/com.deniscerri.ytdl/en-US/phoneScreenshots/05.png",
       "https://f-droid.org/repo/com.deniscerri.ytdl/en-US/phoneScreenshots/06.png"
     ],
-    "category": "Multimedia",
+    "category": "Tools",
     "version": "1.9.1.1",
     "fileSize": "66.7 MB",
     "minimumAndroid": "Android 7.0 (API 24)",

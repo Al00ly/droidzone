@@ -206,15 +206,17 @@ async function fetchWithRetry(url, options = {}, cfg = {}) {
 //       Multimedia, Security, Lifestyle, Personalization
 // Games: Action, Adventure, Arcade, Puzzle, Racing, Strategy, Simulation, Casual
 const APP_CATEGORY_MAP = [
-  [/security|vpn|proxy|password|2fa|encryption|vault|firewall|antivirus/i, 'Security'],
-  [/camera|photo|gallery|graphics|image|draw/i, 'Photography'],
-  [/multimedia|media player|music|video|podcast|radio|recorder|download|audiobook|ambient sound|lyrics|volume|cast/i, 'Multimedia'],
-  [/messag|phone|sms|social|chat|email|mail|contact|internet|browser|cloud|file transfer|bookmark|forum/i, 'Communication'],
-  [/science|education|dictionary|translation|language|learn|school|university/i, 'Education'],
-  [/note|task|calendar|agenda|writing|reading|ebook|timer|clock|alarm|schedule|calculator|finance|wallet|market|price|shopping list|habit tracker|text editor|text to speech|bookmark/i, 'Productivity'],
-  [/wallpaper|keyboard|ime|launcher|theme|widget|notification|personal|icon pack/i, 'Personalization'],
-  [/sport|health|workout|weather|religion|news|lifestyle|map|navigation|location|travel|meditation|diet|medication/i, 'Lifestyle'],
-  [/system|connectivity|development|file|manager|utility|tools|app manager|remote|network analyzer|dns & hosts|battery|flashlight|emulator|digital wellbeing|inventory|speech recognizer|emergency action|dice/i, 'Tools'],
+  // Order matters: most specific first, Tools last as fallback
+  [/security|vpn|proxy|password|2fa|encryption|vault|firewall|antivirus|privacy.*browser|guard|authenticator/i, 'Security'],
+  [/camera|photo|gallery|graphics|image|draw|art|paint|filter/i, 'Photography'],
+  [/multimedia|media player|player.*video|music|video|podcast|radio|recorder|download.*manager|audiobook|ambient sound|lyrics|volume|cast|equalizer/i, 'Multimedia'],
+  [/messag|phone|sms|social|chat|email|mail|contact|dialer|voip|sip|matrix|telegram|whatsapp|signal|element|discord|meet|video.*call/i, 'Communication'],
+  [/internet|browser|web.*browser|crawler|search.*engine|cloud|file transfer|bookmark|forum|rss|news.*reader/i, 'Communication'],
+  [/science|education|dictionary|translation|language|learn|school|university|quiz|flashcard|anki|math|physics|chemistry|biology/i, 'Education'],
+  [/note|task|todo|calendar|agenda|writing|reading|ebook|reader|timer|clock|alarm|schedule|planner|reminder|calculator|finance|wallet|budget|expense|shopping list|habit tracker|text editor|text to speech|ocr|office|document/i, 'Productivity'],
+  [/wallpaper|keyboard|ime|launcher|theme|widget|notification|personal|icon pack|live.*wallpaper|font/i, 'Personalization'],
+  [/sport|health|workout|fitness|weather|religion|quran|prayer|news|lifestyle|map|navigation|location|travel|meditation|yoga|diet|medication|medical|cooking|food/i, 'Lifestyle'],
+  [/system|connectivity|development|file|manager|utility|tool\b|app.*manager|remote|network.*analyzer|dns.*hosts|battery|flashlight|emulator|digital.*wellbeing|inventory|speech.*recognizer|emergency.*action|dice|automation|backup|sync/i, 'Tools'],
 ];
 
 const GAME_CATEGORY_MAP = [

@@ -60,6 +60,9 @@
       about: 'About', contact: 'Contact', privacy: 'Privacy', terms: 'Terms', disclaimer: 'Disclaimer', dmca: 'DMCA',
       allRights: 'All rights reserved.',
       directApk: 'Direct .apk',
+      // Category translations
+      cat_Tools: 'Tools', cat_Productivity: 'Productivity', cat_Education: 'Education', cat_Communication: 'Communication', cat_Photography: 'Photography', cat_Multimedia: 'Multimedia', cat_Security: 'Security', cat_Lifestyle: 'Lifestyle', cat_Personalization: 'Personalization',
+      cat_Action: 'Action', cat_Adventure: 'Adventure', cat_Arcade: 'Arcade', cat_Puzzle: 'Puzzle', cat_Racing: 'Racing', cat_Strategy: 'Strategy', cat_Simulation: 'Simulation', cat_Casual: 'Casual',
     },
     ar: {
       dir: 'rtl', lang: 'ar',
@@ -116,11 +119,18 @@
       about: 'من نحن', contact: 'اتصل بنا', privacy: 'سياسة الخصوصية', terms: 'الشروط والأحكام', disclaimer: 'إخلاء المسؤولية', dmca: 'DMCA',
       allRights: 'جميع الحقوق محفوظة.',
       directApk: 'تحميل مباشر .apk',
+      cat_Tools: 'أدوات', cat_Productivity: 'إنتاجية', cat_Education: 'تعليم', cat_Communication: 'تواصل', cat_Photography: 'تصوير', cat_Multimedia: 'وسائط', cat_Security: 'أمان', cat_Lifestyle: 'نمط حياة', cat_Personalization: 'تخصيص',
+      cat_Action: 'أكشن', cat_Adventure: 'مغامرات', cat_Arcade: 'أركيد', cat_Puzzle: 'ألغاز', cat_Racing: 'سباق', cat_Strategy: 'استراتيجية', cat_Simulation: 'محاكاة', cat_Casual: 'كاجوال',
     }
   };
 
-  var APP_CATEGORIES = ['Tools', 'Productivity', 'Education', 'Communication', 'Photography', 'Multimedia', 'Security', 'Lifestyle', 'Personalization'];
-  var GAME_CATEGORIES = ['Action', 'Adventure', 'Arcade', 'Puzzle', 'Racing', 'Strategy', 'Simulation', 'Casual'];
+  var APP_CATEGORIES = ['Communication', 'Multimedia', 'Photography', 'Productivity', 'Education', 'Lifestyle', 'Personalization', 'Security', 'Tools'];
+  var GAME_CATEGORIES = ['Puzzle', 'Casual', 'Action', 'Adventure', 'Arcade', 'Racing', 'Strategy', 'Simulation']; // most common first
+  var CATEGORY_I18N = {
+    en: { Tools: 'Tools', Productivity: 'Productivity', Education: 'Education', Communication: 'Communication', Photography: 'Photography', Multimedia: 'Multimedia', Security: 'Security', Lifestyle: 'Lifestyle', Personalization: 'Personalization', Action: 'Action', Adventure: 'Adventure', Arcade: 'Arcade', Puzzle: 'Puzzle', Racing: 'Racing', Strategy: 'Strategy', Simulation: 'Simulation', Casual: 'Casual' },
+    ar: { Tools: 'أدوات', Productivity: 'إنتاجية', Education: 'تعليم', Communication: 'تواصل', Photography: 'تصوير', Multimedia: 'وسائط', Security: 'أمان', Lifestyle: 'نمط حياة', Personalization: 'تخصيص', Action: 'أكشن', Adventure: 'مغامرات', Arcade: 'أركيد', Puzzle: 'ألغاز', Racing: 'سباق', Strategy: 'استراتيجية', Simulation: 'محاكاة', Casual: 'كاجوال' }
+  };
+  function catLabel(cat) { var lang = getLang(); var map = CATEGORY_I18N[getLang()] || CATEGORY_I18N.en; return map[cat] || cat; }
 
   // Footer/legal page keys will be handled via static bilingual HTML; no JS needed
 
@@ -231,7 +241,7 @@
       ? '<img class="card-icon" src="' + esc(item.icon) + '" alt="' + esc(name) + '" loading="lazy" onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\'"><span class="card-icon-fallback" style="display:none">' + esc(initial(name)) + '</span>'
       : '<span class="card-icon-fallback">' + esc(initial(name)) + '</span>';
     var badges = '';
-    if (item.category) badges += '<span class="badge badge-cat">' + esc(item.category) + '</span>';
+    if (item.category) badges += '<span class="badge badge-cat">' + esc(catLabel(item.category)) + '</span>';
     if (item.version) badges += '<span class="badge">v' + esc(item.version) + '</span>';
     if (item.featured) badges += '<span class="badge">★ ' + esc(t('featured')) + '</span>';
     return '' +
@@ -285,7 +295,7 @@
       if (!chipsWrap) return;
       var cats = ['all'].concat(categories);
       chipsWrap.innerHTML = cats.map(function (c) {
-        var label = c === 'all' ? t('all') : c;
+        var label = c === 'all' ? t('all') : catLabel(c);
         var active = state.category === c ? ' active' : '';
         return '<button type="button" class="chip' + active + '" data-cat="' + esc(c) + '">' + esc(label) + '</button>';
       }).join('');
@@ -373,7 +383,7 @@
     }).join('');
     var rows = [
       [t('developer'), item.developer || '—'],
-      [t('category'), item.category || '—'],
+      [t('category'), catLabel(item.category) || '—'],
       [t('version'), item.version || '—'],
       [t('size'), item.fileSize || '—'],
       [t('minAndroid'), item.minimumAndroid || '—'],

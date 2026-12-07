@@ -1,10 +1,10 @@
 {
-  "lastSuccessfulImport": "2026-12-07T07:17:44.555Z",
+  "lastSuccessfulImport": "2026-12-07T07:25:56.503Z",
   "totalApps": 5592,
   "totalGames": 433,
-  "added": 4125,
-  "updated": 328,
-  "skipped": 2042,
+  "added": 0,
+  "updated": 110,
+  "skipped": 6385,
   "errors": 1,
   "sources": [
     {
@@ -23,7 +23,7 @@
       "name": "GitHub",
       "status": "error",
       "count": 0,
-      "message": "GitHub source failed for all repos: TeamNewPipe/NewPipe: GitHub rate limit for https://api.github.com/repos/TeamNewPipe/NewPipe (resets in 1809s); AntennaPod/AntennaPod: GitHub rate limit for https://api.github.com/repos/AntennaPod/AntennaPod (resets in 1803s); briar/briar: GitHub rate limit for https://api.github.com/repos/briar/briar (resets in 1797s); termux/termux-app: GitHub rate limit for https://api.github.com/repos/termux/termux-app (resets in 1790s); videolan/vlc-android: GitHub rate li"
+      "message": "GitHub source failed for all repos: TeamNewPipe/NewPipe: GitHub rate limit for https://api.github.com/repos/TeamNewPipe/NewPipe (resets in 1317s); AntennaPod/AntennaPod: GitHub rate limit for https://api.github.com/repos/AntennaPod/AntennaPod (resets in 1311s); briar/briar: GitHub rate limit for https://api.github.com/repos/briar/briar (resets in 1305s); termux/termux-app: GitHub rate limit for https://api.github.com/repos/termux/termux-app (resets in 1299s); videolan/vlc-android: GitHub rate li"
     },
     {
       "name": "F-Droid Archive",
@@ -38,5 +38,5 @@
       "message": "Disabled in sources.json"
     }
   ],
-  "generatedAt": "2026-12-07T07:17:44.555Z"
+  "generatedAt": "2026-12-07T07:25:56.503Z"
 }
