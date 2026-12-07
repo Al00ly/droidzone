@@ -83,7 +83,7 @@
       errors: 'أخطاء',
       never: 'أبدًا',
       details: 'التفاصيل',
-      get: 'تحميل',
+      get: 'تنزيل التطبيق',
       officialSource: 'المصدر الرسمي',
       version: 'الإصدار',
       size: 'الحجم',
@@ -243,8 +243,7 @@
         '<p class="desc">' + esc(desc) + '</p>' +
         '<div class="card-meta">' + badges + '</div>' +
         '<div class="card-actions">' +
-          '<a class="btn btn-sm" href="app.html?id=' + encodeURIComponent(item.id) + '">' + esc(t('details')) + '</a>' +
-          (item.storeUrl ? '<a class="btn btn-sm btn-primary" href="' + esc(item.storeUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(t('get')) + '</a>' : '') +
+          '<a class="btn btn-sm btn-primary" href="app.html?id=' + encodeURIComponent(item.id) + '">' + esc(t('get')) + '</a>' +
         '</div>' +
       '</article>';
   }
@@ -397,8 +396,8 @@
         '<div class="detail-title"><h1>' + esc(name) + '</h1>' +
         '<div class="dev">' + esc(item.developer || '') + ' · ' + esc(item.category || '') + '</div>' +
         '<div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">' +
-          (item.storeUrl ? '<a class="btn btn-primary" href="' + esc(item.storeUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(t('officialSource')) + ' ↗</a>' : '') +
-          (item.downloadUrl ? '<a class="btn" href="' + esc(item.downloadUrl) + '" target="_blank" rel="noopener noreferrer" download>' + esc(t('directApk')) + ' ⬇</a>' : '') +
+          (item.storeUrl ? '<a class="btn btn-danger" href="' + esc(item.storeUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(t('officialSource')) + ' ↗</a>' : '') +
+          (item.downloadUrl ? '<a class="btn btn-primary" href="' + esc(item.downloadUrl) + '" target="_blank" rel="noopener noreferrer" download>' + esc(t('directApk')) + ' ⬇</a>' : '') +
           (item.sourceUrl && item.sourceUrl !== item.storeUrl ? '<a class="btn" href="' + esc(item.sourceUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(t('source')) + '</a>' : '') +
         '</div></div>' +
       '</div>' +
