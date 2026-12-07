@@ -396,7 +396,7 @@
         '<div class="detail-title"><h1>' + esc(name) + '</h1>' +
         '<div class="dev">' + esc(item.developer || '') + ' · ' + esc(item.category || '') + '</div>' +
         '<div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">' +
-          (item.storeUrl ? '<a class="btn btn-danger" href="' + esc(item.storeUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(t('officialSource')) + ' ↗</a>' : '') +
+          (item.storeUrl ? '<a class="btn ' + (item.sourceName === 'F-Droid' ? 'btn-info' : 'btn-danger') + '" href="' + esc(item.storeUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(t('officialSource')) + ' ↗</a>' : '') +
           (item.downloadUrl ? '<a class="btn btn-primary" href="' + esc(item.downloadUrl) + '" target="_blank" rel="noopener noreferrer" download>' + esc(t('directApk')) + ' ⬇</a>' : '') +
           (item.sourceUrl && item.sourceUrl !== item.storeUrl ? '<a class="btn" href="' + esc(item.sourceUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(t('source')) + '</a>' : '') +
         '</div></div>' +
