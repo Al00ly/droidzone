@@ -1,0 +1,30 @@
+{
+  "lastSuccessfulImport": "2026-12-07T04:33:20.102Z",
+  "totalApps": 946,
+  "totalGames": 64,
+  "added": 952,
+  "updated": 39,
+  "skipped": 21,
+  "errors": 0,
+  "sources": [
+    {
+      "name": "F-Droid",
+      "status": "ok",
+      "count": 1000,
+      "message": ""
+    },
+    {
+      "name": "GitHub",
+      "status": "ok",
+      "count": 12,
+      "message": ""
+    },
+    {
+      "name": "Official developer feeds",
+      "status": "disabled",
+      "count": 0,
+      "message": "Disabled in sources.json"
+    }
+  ],
+  "generatedAt": "2026-12-07T04:33:20.102Z"
+}
