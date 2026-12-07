@@ -3,12 +3,12 @@
   "version": 1,
   "description": "DroidZone importer configuration. Set enabled to true/false to turn sources on/off. You do not need to edit the importer code.",
   "settings": {
-    "maxPackagesPerSource": 1000,
+    "maxPackagesPerSource": 0,
     "maxScreenshots": 6,
     "requestTimeoutMs": 60000,
     "maxRetries": 3,
     "userAgent": "DroidZone-Importer/1.0 (https://f-droid.org)",
-    "_comment_maxPackagesPerSource": "1000 = import the 1000 most recently updated F-Droid packages (keeps the site fast and free-tier friendly). Set to 0 to import ALL packages (about 5000, ~17MB JSON)."
+    "_comment_maxPackagesPerSource": "0 = fetch ALL packages (~5000 F-Droid + ~1000 Izzy). 1000 = only most recent. Daily auto-import will fetch all."
   },
   "sources": {
     "fdroid": {
@@ -43,6 +43,12 @@
         { "repo": "syncthing/syncthing-android", "contentTypeHint": "app", "categoryHint": "Tools" },
         { "repo": "nextcloud/android", "contentTypeHint": "app", "categoryHint": "Tools" },
         { "repo": "osmandapp/OsmAnd", "contentTypeHint": "app", "categoryHint": "Tools" },
+        { "repo": "Telegram-FOSS-Team/Telegram-FOSS", "contentTypeHint": "app", "categoryHint": "Communication" },
+        { "repo": "signalapp/Signal-Android", "contentTypeHint": "app", "categoryHint": "Communication" },
+        { "repo": "element-hq/element-android", "contentTypeHint": "app", "categoryHint": "Communication" },
+        { "repo": "tuskyapp/Tusky", "contentTypeHint": "app", "categoryHint": "Communication" },
+        { "repo": "mollyim/mollyim-android", "contentTypeHint": "app", "categoryHint": "Communication" },
+        { "repo": "Mastodon/mastodon-android", "contentTypeHint": "app", "categoryHint": "Communication" },
         { "repo": "00-Evan/shattered-pixel-dungeon", "contentTypeHint": "game", "categoryHint": "Adventure" },
         { "repo": "Anuken/Mindustry", "contentTypeHint": "game", "categoryHint": "Strategy" }
       ]

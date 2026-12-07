@@ -1,29 +1,29 @@
 {
-  "lastSuccessfulImport": "2026-12-07T07:01:22.193Z",
-  "totalApps": 1833,
-  "totalGames": 68,
-  "added": 0,
-  "updated": 30,
-  "skipped": 1976,
-  "errors": 6,
+  "lastSuccessfulImport": "2026-12-07T07:17:44.555Z",
+  "totalApps": 5592,
+  "totalGames": 433,
+  "added": 4125,
+  "updated": 328,
+  "skipped": 2042,
+  "errors": 1,
   "sources": [
     {
       "name": "F-Droid",
       "status": "ok",
-      "count": 1000,
+      "count": 5094,
       "message": ""
     },
     {
       "name": "IzzyOnDroid",
       "status": "ok",
-      "count": 891,
+      "count": 922,
       "message": ""
     },
     {
       "name": "GitHub",
-      "status": "ok",
-      "count": 6,
-      "message": "beemdevelopment/Aegis: GitHub rate limit for https://api.github.com/repos/beemdevelopment/Aegis (resets in 2718s); syncthing/syncthing-android: GitHub rate limit for https://api.github.com/repos/syncthing/syncthing-android (resets in 2712s); nextcloud/android: GitHub rate limit for https://api.github.com/repos/nextcloud/android (resets in 2706s); osmandapp/OsmAnd: GitHub rate limit for https://api.github.com/repos/osmandapp/OsmAnd (resets in 2700s); 00-Evan/shattered-pixel-dungeon: GitHub rate l"
+      "status": "error",
+      "count": 0,
+      "message": "GitHub source failed for all repos: TeamNewPipe/NewPipe: GitHub rate limit for https://api.github.com/repos/TeamNewPipe/NewPipe (resets in 1809s); AntennaPod/AntennaPod: GitHub rate limit for https://api.github.com/repos/AntennaPod/AntennaPod (resets in 1803s); briar/briar: GitHub rate limit for https://api.github.com/repos/briar/briar (resets in 1797s); termux/termux-app: GitHub rate limit for https://api.github.com/repos/termux/termux-app (resets in 1790s); videolan/vlc-android: GitHub rate li"
     },
     {
       "name": "F-Droid Archive",
@@ -38,5 +38,5 @@
       "message": "Disabled in sources.json"
     }
   ],
-  "generatedAt": "2026-12-07T07:01:22.193Z"
+  "generatedAt": "2026-12-07T07:17:44.555Z"
 }
