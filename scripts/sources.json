@@ -17,13 +17,21 @@
       "indexUrl": "https://f-droid.org/repo/index-v2.json",
       "repoBaseUrl": "https://f-droid.org/repo",
       "pageUrlTemplate": "https://f-droid.org/packages/{package}/",
-      "description": "PRIMARY SOURCE. Official F-Droid repository metadata."
+      "description": "PRIMARY SOURCE. Official F-Droid repository metadata + 5 official mirrors."
+    },
+    "izzyondroid": {
+      "enabled": true,
+      "name": "IzzyOnDroid",
+      "indexUrl": "https://apt.izzysoft.de/fdroid/repo/index-v2.json",
+      "repoBaseUrl": "https://apt.izzysoft.de/fdroid/repo",
+      "pageUrlTemplate": "https://apt.izzysoft.de/packages/{package}/",
+      "description": "SECOND SOURCE. IzzyOnDroid F-Droid compatible repo + mirrors."
     },
     "github": {
       "enabled": true,
       "name": "GitHub",
       "apiBaseUrl": "https://api.github.com",
-      "description": "SECONDARY SOURCE. Official GitHub REST API for public open-source Android repos and Releases.",
+      "description": "THIRD SOURCE. Official GitHub REST API for public open-source Android repos and Releases.",
       "repositories": [
         { "repo": "TeamNewPipe/NewPipe", "contentTypeHint": "app", "categoryHint": "Multimedia" },
         { "repo": "AntennaPod/AntennaPod", "contentTypeHint": "app", "categoryHint": "Multimedia" },
@@ -39,10 +47,18 @@
         { "repo": "Anuken/Mindustry", "contentTypeHint": "game", "categoryHint": "Strategy" }
       ]
     },
+    "fdroidArchive": {
+      "enabled": false,
+      "name": "F-Droid Archive",
+      "indexUrl": "https://f-droid.org/archive/index-v2.json",
+      "repoBaseUrl": "https://f-droid.org/archive",
+      "pageUrlTemplate": "https://f-droid.org/packages/{package}/",
+      "description": "FOURTH SOURCE. Older versions from F-Droid archive (disabled by default to keep size small, enable if you want even more mirrors)."
+    },
     "officialFeeds": {
       "enabled": false,
       "name": "Official developer feeds",
-      "description": "THIRD SOURCE. Only use official developer sites/feeds where automated access is permitted. Disabled by default. Add entries below to enable.",
+      "description": "FIFTH SOURCE. Only use official developer sites/feeds where automated access is permitted. Disabled by default. Add entries below to enable.",
       "feeds": []
     }
   }

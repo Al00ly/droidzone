@@ -1,11 +1,11 @@
 {
-  "lastSuccessfulImport": "2026-12-07T06:46:13.853Z",
-  "totalApps": 946,
-  "totalGames": 64,
+  "lastSuccessfulImport": "2026-12-07T07:01:22.193Z",
+  "totalApps": 1833,
+  "totalGames": 68,
   "added": 0,
-  "updated": 1010,
-  "skipped": 2,
-  "errors": 0,
+  "updated": 30,
+  "skipped": 1976,
+  "errors": 6,
   "sources": [
     {
       "name": "F-Droid",
@@ -14,10 +14,22 @@
       "message": ""
     },
     {
+      "name": "IzzyOnDroid",
+      "status": "ok",
+      "count": 891,
+      "message": ""
+    },
+    {
       "name": "GitHub",
       "status": "ok",
-      "count": 12,
-      "message": ""
+      "count": 6,
+      "message": "beemdevelopment/Aegis: GitHub rate limit for https://api.github.com/repos/beemdevelopment/Aegis (resets in 2718s); syncthing/syncthing-android: GitHub rate limit for https://api.github.com/repos/syncthing/syncthing-android (resets in 2712s); nextcloud/android: GitHub rate limit for https://api.github.com/repos/nextcloud/android (resets in 2706s); osmandapp/OsmAnd: GitHub rate limit for https://api.github.com/repos/osmandapp/OsmAnd (resets in 2700s); 00-Evan/shattered-pixel-dungeon: GitHub rate l"
+    },
+    {
+      "name": "F-Droid Archive",
+      "status": "disabled",
+      "count": 0,
+      "message": "Disabled in sources.json"
     },
     {
       "name": "Official developer feeds",
@@ -26,5 +38,5 @@
       "message": "Disabled in sources.json"
     }
   ],
-  "generatedAt": "2026-12-07T06:46:13.853Z"
+  "generatedAt": "2026-12-07T07:01:22.193Z"
 }

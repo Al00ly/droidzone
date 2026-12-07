@@ -24,9 +24,12 @@
     "sourceUrl": "https://f-droid.org/packages/org99managers.futsal_edition/",
     "storeUrl": "https://f-droid.org/packages/org99managers.futsal_edition/",
     "downloadUrl": "https://f-droid.org/repo/org99managers.futsal_edition_21.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/org99managers.futsal_edition_21.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/org99managers.futsal_edition_21.apk"
+      "https://f-droid.org/repo/org99managers.futsal_edition_21.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/org99managers.futsal_edition_21.apk",
+      "https://ftp.agdsn.de/fdroid/repo/org99managers.futsal_edition_21.apk",
+      "https://ftp.fau.de/fdroid/repo/org99managers.futsal_edition_21.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -57,9 +60,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.sidhant.arrowescape/",
     "storeUrl": "https://f-droid.org/packages/com.sidhant.arrowescape/",
     "downloadUrl": "https://f-droid.org/repo/com.sidhant.arrowescape_163.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.arrowescape_163.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.sidhant.arrowescape_163.apk"
+      "https://f-droid.org/repo/com.sidhant.arrowescape_163.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.arrowescape_163.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.sidhant.arrowescape_163.apk",
+      "https://ftp.fau.de/fdroid/repo/com.sidhant.arrowescape_163.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -92,9 +98,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.guiforge.bati/",
     "storeUrl": "https://f-droid.org/packages/com.guiforge.bati/",
     "downloadUrl": "https://f-droid.org/repo/com.guiforge.bati_21700.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.guiforge.bati_21700.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.guiforge.bati_21700.apk"
+      "https://f-droid.org/repo/com.guiforge.bati_21700.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.guiforge.bati_21700.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.guiforge.bati_21700.apk",
+      "https://ftp.fau.de/fdroid/repo/com.guiforge.bati_21700.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -124,9 +133,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.sidhant.binarypuzzle/",
     "storeUrl": "https://f-droid.org/packages/com.sidhant.binarypuzzle/",
     "downloadUrl": "https://f-droid.org/repo/com.sidhant.binarypuzzle_33.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.binarypuzzle_33.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.sidhant.binarypuzzle_33.apk"
+      "https://f-droid.org/repo/com.sidhant.binarypuzzle_33.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.binarypuzzle_33.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.sidhant.binarypuzzle_33.apk",
+      "https://ftp.fau.de/fdroid/repo/com.sidhant.binarypuzzle_33.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -156,9 +168,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.sidhant.blockblast/",
     "storeUrl": "https://f-droid.org/packages/com.sidhant.blockblast/",
     "downloadUrl": "https://f-droid.org/repo/com.sidhant.blockblast_83.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.blockblast_83.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.sidhant.blockblast_83.apk"
+      "https://f-droid.org/repo/com.sidhant.blockblast_83.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.blockblast_83.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.sidhant.blockblast_83.apk",
+      "https://ftp.fau.de/fdroid/repo/com.sidhant.blockblast_83.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -188,9 +203,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.sidhant.blocksort/",
     "storeUrl": "https://f-droid.org/packages/com.sidhant.blocksort/",
     "downloadUrl": "https://f-droid.org/repo/com.sidhant.blocksort_23.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.blocksort_23.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.sidhant.blocksort_23.apk"
+      "https://f-droid.org/repo/com.sidhant.blocksort_23.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.blocksort_23.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.sidhant.blocksort_23.apk",
+      "https://ftp.fau.de/fdroid/repo/com.sidhant.blocksort_23.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -223,9 +241,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.blockdrop.game/",
     "storeUrl": "https://f-droid.org/packages/com.blockdrop.game/",
     "downloadUrl": "https://f-droid.org/repo/com.blockdrop.game_773.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.blockdrop.game_773.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.blockdrop.game_773.apk"
+      "https://f-droid.org/repo/com.blockdrop.game_773.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.blockdrop.game_773.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.blockdrop.game_773.apk",
+      "https://ftp.fau.de/fdroid/repo/com.blockdrop.game_773.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -258,9 +279,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.inspiredandroid.braincup/",
     "storeUrl": "https://f-droid.org/packages/com.inspiredandroid.braincup/",
     "downloadUrl": "https://f-droid.org/repo/com.inspiredandroid.braincup_164.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.inspiredandroid.braincup_164.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.inspiredandroid.braincup_164.apk"
+      "https://f-droid.org/repo/com.inspiredandroid.braincup_164.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.inspiredandroid.braincup_164.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.inspiredandroid.braincup_164.apk",
+      "https://ftp.fau.de/fdroid/repo/com.inspiredandroid.braincup_164.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -293,9 +317,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.clavierhaus.gnubg/",
     "storeUrl": "https://f-droid.org/packages/com.clavierhaus.gnubg/",
     "downloadUrl": "https://f-droid.org/repo/com.clavierhaus.gnubg_105.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.clavierhaus.gnubg_105.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.clavierhaus.gnubg_105.apk"
+      "https://f-droid.org/repo/com.clavierhaus.gnubg_105.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.clavierhaus.gnubg_105.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.clavierhaus.gnubg_105.apk",
+      "https://ftp.fau.de/fdroid/repo/com.clavierhaus.gnubg_105.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -326,9 +353,12 @@
     "sourceUrl": "https://f-droid.org/packages/dk.cocode.chess/",
     "storeUrl": "https://f-droid.org/packages/dk.cocode.chess/",
     "downloadUrl": "https://f-droid.org/repo/dk.cocode.chess_5027.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/dk.cocode.chess_5027.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/dk.cocode.chess_5027.apk"
+      "https://f-droid.org/repo/dk.cocode.chess_5027.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/dk.cocode.chess_5027.apk",
+      "https://ftp.agdsn.de/fdroid/repo/dk.cocode.chess_5027.apk",
+      "https://ftp.fau.de/fdroid/repo/dk.cocode.chess_5027.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -361,9 +391,49 @@
     "sourceUrl": "https://f-droid.org/packages/io.github.choganhq.chogan/",
     "storeUrl": "https://f-droid.org/packages/io.github.choganhq.chogan/",
     "downloadUrl": "https://f-droid.org/repo/io.github.choganhq.chogan_70.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/io.github.choganhq.chogan_70.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/io.github.choganhq.chogan_70.apk"
+      "https://f-droid.org/repo/io.github.choganhq.chogan_70.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/io.github.choganhq.chogan_70.apk",
+      "https://ftp.agdsn.de/fdroid/repo/io.github.choganhq.chogan_70.apk",
+      "https://ftp.fau.de/fdroid/repo/io.github.choganhq.chogan_70.apk"
+    ],
+    "downloadPermission": "unknown",
+    "contentType": "game",
+    "featured": false,
+    "importedAutomatically": true
+  },
+  {
+    "id": "com-uravgcode-chooser",
+    "packageName": "com.uravgcode.chooser",
+    "name": "Chooser",
+    "nameAr": "Chooser",
+    "developer": "Your Average Code",
+    "description": "Chooser is an Android app designed to help you make random selections among friends or groups. Whether you're deciding who should pay at the checkout, who should start a game, or which teams to play in, Chooser has you covered. With Chooser, everyone simply touches the screen to select random fingers, ensuring fair and unbiased decisions every time. It adds an exciting twist to decision-making, making it not only fair but also entertaining. Features Choose a random person from the group Select multiple people at once Divide people into customizable groups Easily count through a group",
+    "descriptionAr": "Chooser ist eine Android-App, die dabei hilft, eine zufällige Auswahl unter Freunden oder anderen Gruppen zu treffen. Egal ob zu entscheiden, wer an der Kasse zahlen soll, wer ein Spiel beginnen soll oder in welchen Teams man spielt. Jeder berührt einfach den Bildschirm, um die zufällig ausgewählten Personen zu bestimmen. Das macht die Entscheidungsfindung nicht nur fair, sondern auch unterhaltsam. Funktionen Wähle eine zufällige Person aus Wähle mehrere Personen aus Teile Personen in Gruppen ein Zähle durch eine Gruppe durch",
+    "icon": "https://apt.izzysoft.de/fdroid/repo/com.uravgcode.chooser/en-US/icon.png",
+    "screenshots": [
+      "https://apt.izzysoft.de/fdroid/repo/com.uravgcode.chooser/en-US/phoneScreenshots/1.png",
+      "https://apt.izzysoft.de/fdroid/repo/com.uravgcode.chooser/en-US/phoneScreenshots/2.png",
+      "https://apt.izzysoft.de/fdroid/repo/com.uravgcode.chooser/en-US/phoneScreenshots/3.png",
+      "https://apt.izzysoft.de/fdroid/repo/com.uravgcode.chooser/en-US/phoneScreenshots/4.png",
+      "https://apt.izzysoft.de/fdroid/repo/com.uravgcode.chooser/en-US/phoneScreenshots/5.png"
+    ],
+    "category": "Casual",
+    "version": "1.5.0",
+    "fileSize": "1.5 MB",
+    "minimumAndroid": "Android 8.0 (API 26)",
+    "updatedAt": "2026-10-07T18:24:54.000Z",
+    "sourceName": "IzzyOnDroid",
+    "sourceUrl": "https://apt.izzysoft.de/packages/com.uravgcode.chooser/",
+    "storeUrl": "https://apt.izzysoft.de/packages/com.uravgcode.chooser/",
+    "downloadUrl": "https://apt.izzysoft.de/fdroid/repo/com.uravgcode.chooser_26.apk",
+    "alternativeDownloadUrl": "https://izzy.zw.is/fdroid/repo/com.uravgcode.chooser_26.apk",
+    "downloadUrls": [
+      "https://apt.izzysoft.de/fdroid/repo/com.uravgcode.chooser_26.apk",
+      "https://izzy.zw.is/fdroid/repo/com.uravgcode.chooser_26.apk",
+      "https://packages.codeberg.org/~izzy/fdroid/repo/com.uravgcode.chooser_26.apk",
+      "https://izzy.katastima.org/fdroid/repo/com.uravgcode.chooser_26.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -396,9 +466,12 @@
     "sourceUrl": "https://f-droid.org/packages/de.taymaerz.cubit/",
     "storeUrl": "https://f-droid.org/packages/de.taymaerz.cubit/",
     "downloadUrl": "https://f-droid.org/repo/de.taymaerz.cubit_25.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/de.taymaerz.cubit_25.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/de.taymaerz.cubit_25.apk"
+      "https://f-droid.org/repo/de.taymaerz.cubit_25.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/de.taymaerz.cubit_25.apk",
+      "https://ftp.agdsn.de/fdroid/repo/de.taymaerz.cubit_25.apk",
+      "https://ftp.fau.de/fdroid/repo/de.taymaerz.cubit_25.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -428,9 +501,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.sidhant.dailycrossword/",
     "storeUrl": "https://f-droid.org/packages/com.sidhant.dailycrossword/",
     "downloadUrl": "https://f-droid.org/repo/com.sidhant.dailycrossword_13.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.dailycrossword_13.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.sidhant.dailycrossword_13.apk"
+      "https://f-droid.org/repo/com.sidhant.dailycrossword_13.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.dailycrossword_13.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.sidhant.dailycrossword_13.apk",
+      "https://ftp.fau.de/fdroid/repo/com.sidhant.dailycrossword_13.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -463,9 +539,48 @@
     "sourceUrl": "https://f-droid.org/packages/com.joebywan.daybook/",
     "storeUrl": "https://f-droid.org/packages/com.joebywan.daybook/",
     "downloadUrl": "https://f-droid.org/repo/com.joebywan.daybook_409.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.joebywan.daybook_409.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.joebywan.daybook_409.apk"
+      "https://f-droid.org/repo/com.joebywan.daybook_409.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.joebywan.daybook_409.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.joebywan.daybook_409.apk",
+      "https://ftp.fau.de/fdroid/repo/com.joebywan.daybook_409.apk"
+    ],
+    "downloadPermission": "unknown",
+    "contentType": "game",
+    "featured": false,
+    "importedAutomatically": true
+  },
+  {
+    "id": "io-github-giuig-decisioninja",
+    "packageName": "io.github.giuig.decisioninja",
+    "name": "Decisioninja",
+    "nameAr": "Decisioninja",
+    "developer": "Giuig",
+    "description": "Decisioninja is a minimalist random decision maker app with Material You design. Features: Dice roller (1-6 dice, custom die sizes) Coin flip with animated flip Random pointer wheel for choices Binary choice picker (Yes/No, Heads/Tails, etc.) History of recent decisions Beautiful Material You theming (dynamic colors) Dark and light mode support Fully localized (English, Italian, French, German, Spanish, Japanese) No ads, no tracking, fully open source",
+    "descriptionAr": "Decisioninja is a minimalist random decision maker app with Material You design. Features: Dice roller (1-6 dice, custom die sizes) Coin flip with animated flip Random pointer wheel for choices Binary choice picker (Yes/No, Heads/Tails, etc.) History of recent decisions Beautiful Material You theming (dynamic colors) Dark and light mode support Fully localized (English, Italian, French, German, Spanish, Japanese) No ads, no tracking, fully open source",
+    "icon": "https://apt.izzysoft.de/fdroid/repo/io.github.giuig.decisioninja/en-US/icon.png",
+    "screenshots": [
+      "https://apt.izzysoft.de/fdroid/repo/io.github.giuig.decisioninja/en-US/phoneScreenshots/Screenshot_20260408-210524_Decisioninja.png",
+      "https://apt.izzysoft.de/fdroid/repo/io.github.giuig.decisioninja/en-US/phoneScreenshots/Screenshot_20260408-210528_Decisioninja.png",
+      "https://apt.izzysoft.de/fdroid/repo/io.github.giuig.decisioninja/en-US/phoneScreenshots/Screenshot_20260408-210533_Decisioninja.png",
+      "https://apt.izzysoft.de/fdroid/repo/io.github.giuig.decisioninja/en-US/phoneScreenshots/Screenshot_20260408-210546_Decisioninja.png"
+    ],
+    "category": "Casual",
+    "version": "1.7.0",
+    "fileSize": "10.2 MB",
+    "minimumAndroid": "Android 8.0 (API 26)",
+    "updatedAt": "2026-09-26T17:47:20.000Z",
+    "sourceName": "IzzyOnDroid",
+    "sourceUrl": "https://apt.izzysoft.de/packages/io.github.giuig.decisioninja/",
+    "storeUrl": "https://apt.izzysoft.de/packages/io.github.giuig.decisioninja/",
+    "downloadUrl": "https://apt.izzysoft.de/fdroid/repo/io.github.giuig.decisioninja_12700.apk",
+    "alternativeDownloadUrl": "https://izzy.zw.is/fdroid/repo/io.github.giuig.decisioninja_12700.apk",
+    "downloadUrls": [
+      "https://apt.izzysoft.de/fdroid/repo/io.github.giuig.decisioninja_12700.apk",
+      "https://izzy.zw.is/fdroid/repo/io.github.giuig.decisioninja_12700.apk",
+      "https://packages.codeberg.org/~izzy/fdroid/repo/io.github.giuig.decisioninja_12700.apk",
+      "https://izzy.katastima.org/fdroid/repo/io.github.giuig.decisioninja_12700.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -498,9 +613,12 @@
     "sourceUrl": "https://f-droid.org/packages/org.xolatgames.dima.defense/",
     "storeUrl": "https://f-droid.org/packages/org.xolatgames.dima.defense/",
     "downloadUrl": "https://f-droid.org/repo/org.xolatgames.dima.defense_20.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/org.xolatgames.dima.defense_20.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/org.xolatgames.dima.defense_20.apk"
+      "https://f-droid.org/repo/org.xolatgames.dima.defense_20.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/org.xolatgames.dima.defense_20.apk",
+      "https://ftp.agdsn.de/fdroid/repo/org.xolatgames.dima.defense_20.apk",
+      "https://ftp.fau.de/fdroid/repo/org.xolatgames.dima.defense_20.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -531,9 +649,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.github.msx80.doorsofdoom/",
     "storeUrl": "https://f-droid.org/packages/com.github.msx80.doorsofdoom/",
     "downloadUrl": "https://f-droid.org/repo/com.github.msx80.doorsofdoom_11.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.github.msx80.doorsofdoom_11.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.github.msx80.doorsofdoom_11.apk"
+      "https://f-droid.org/repo/com.github.msx80.doorsofdoom_11.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.github.msx80.doorsofdoom_11.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.github.msx80.doorsofdoom_11.apk",
+      "https://ftp.fau.de/fdroid/repo/com.github.msx80.doorsofdoom_11.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -566,9 +687,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.dede.android_eggs/",
     "storeUrl": "https://f-droid.org/packages/com.dede.android_eggs/",
     "downloadUrl": "https://f-droid.org/repo/com.dede.android_eggs_83.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.dede.android_eggs_83.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.dede.android_eggs_83.apk"
+      "https://f-droid.org/repo/com.dede.android_eggs_83.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.dede.android_eggs_83.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.dede.android_eggs_83.apk",
+      "https://ftp.fau.de/fdroid/repo/com.dede.android_eggs_83.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -598,9 +722,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.github.thewierdnut.endless_mobile/",
     "storeUrl": "https://f-droid.org/packages/com.github.thewierdnut.endless_mobile/",
     "downloadUrl": "https://f-droid.org/repo/com.github.thewierdnut.endless_mobile_64.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.github.thewierdnut.endless_mobile_64.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.github.thewierdnut.endless_mobile_64.apk"
+      "https://f-droid.org/repo/com.github.thewierdnut.endless_mobile_64.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.github.thewierdnut.endless_mobile_64.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.github.thewierdnut.endless_mobile_64.apk",
+      "https://ftp.fau.de/fdroid/repo/com.github.thewierdnut.endless_mobile_64.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -633,9 +760,12 @@
     "sourceUrl": "https://f-droid.org/packages/de.saschahlusiak.freebloks/",
     "storeUrl": "https://f-droid.org/packages/de.saschahlusiak.freebloks/",
     "downloadUrl": "https://f-droid.org/repo/de.saschahlusiak.freebloks_187.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/de.saschahlusiak.freebloks_187.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/de.saschahlusiak.freebloks_187.apk"
+      "https://f-droid.org/repo/de.saschahlusiak.freebloks_187.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/de.saschahlusiak.freebloks_187.apk",
+      "https://ftp.agdsn.de/fdroid/repo/de.saschahlusiak.freebloks_187.apk",
+      "https://ftp.fau.de/fdroid/repo/de.saschahlusiak.freebloks_187.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -664,9 +794,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.samthegliderpilot.godroid/",
     "storeUrl": "https://f-droid.org/packages/com.samthegliderpilot.godroid/",
     "downloadUrl": "https://f-droid.org/repo/com.samthegliderpilot.godroid_23.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.samthegliderpilot.godroid_23.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.samthegliderpilot.godroid_23.apk"
+      "https://f-droid.org/repo/com.samthegliderpilot.godroid_23.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.samthegliderpilot.godroid_23.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.samthegliderpilot.godroid_23.apk",
+      "https://ftp.fau.de/fdroid/repo/com.samthegliderpilot.godroid_23.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -698,9 +831,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.goltzkiste.guessaday/",
     "storeUrl": "https://f-droid.org/packages/com.goltzkiste.guessaday/",
     "downloadUrl": "https://f-droid.org/repo/com.goltzkiste.guessaday_143.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.goltzkiste.guessaday_143.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.goltzkiste.guessaday_143.apk"
+      "https://f-droid.org/repo/com.goltzkiste.guessaday_143.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.goltzkiste.guessaday_143.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.goltzkiste.guessaday_143.apk",
+      "https://ftp.fau.de/fdroid/repo/com.goltzkiste.guessaday_143.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -730,9 +866,12 @@
     "sourceUrl": "https://f-droid.org/packages/app.hexodus.ios/",
     "storeUrl": "https://f-droid.org/packages/app.hexodus.ios/",
     "downloadUrl": "https://f-droid.org/repo/app.hexodus.ios_46.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/app.hexodus.ios_46.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/app.hexodus.ios_46.apk"
+      "https://f-droid.org/repo/app.hexodus.ios_46.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/app.hexodus.ios_46.apk",
+      "https://ftp.agdsn.de/fdroid/repo/app.hexodus.ios_46.apk",
+      "https://ftp.fau.de/fdroid/repo/app.hexodus.ios_46.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -765,9 +904,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.tristinbaker.idlefantasy/",
     "storeUrl": "https://f-droid.org/packages/com.tristinbaker.idlefantasy/",
     "downloadUrl": "https://f-droid.org/repo/com.tristinbaker.idlefantasy_211000.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.tristinbaker.idlefantasy_211000.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.tristinbaker.idlefantasy_211000.apk"
+      "https://f-droid.org/repo/com.tristinbaker.idlefantasy_211000.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.tristinbaker.idlefantasy_211000.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.tristinbaker.idlefantasy_211000.apk",
+      "https://ftp.fau.de/fdroid/repo/com.tristinbaker.idlefantasy_211000.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -799,9 +941,12 @@
     "sourceUrl": "https://f-droid.org/packages/camp.werewolf.infraarcana/",
     "storeUrl": "https://f-droid.org/packages/camp.werewolf.infraarcana/",
     "downloadUrl": "https://f-droid.org/repo/camp.werewolf.infraarcana_23000010.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/camp.werewolf.infraarcana_23000010.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/camp.werewolf.infraarcana_23000010.apk"
+      "https://f-droid.org/repo/camp.werewolf.infraarcana_23000010.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/camp.werewolf.infraarcana_23000010.apk",
+      "https://ftp.agdsn.de/fdroid/repo/camp.werewolf.infraarcana_23000010.apk",
+      "https://ftp.fau.de/fdroid/repo/camp.werewolf.infraarcana_23000010.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -834,9 +979,50 @@
     "sourceUrl": "https://f-droid.org/packages/io.github.ukpratik.lanternsudoku/",
     "storeUrl": "https://f-droid.org/packages/io.github.ukpratik.lanternsudoku/",
     "downloadUrl": "https://f-droid.org/repo/io.github.ukpratik.lanternsudoku_10003.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/io.github.ukpratik.lanternsudoku_10003.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/io.github.ukpratik.lanternsudoku_10003.apk"
+      "https://f-droid.org/repo/io.github.ukpratik.lanternsudoku_10003.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/io.github.ukpratik.lanternsudoku_10003.apk",
+      "https://ftp.agdsn.de/fdroid/repo/io.github.ukpratik.lanternsudoku_10003.apk",
+      "https://ftp.fau.de/fdroid/repo/io.github.ukpratik.lanternsudoku_10003.apk"
+    ],
+    "downloadPermission": "unknown",
+    "contentType": "game",
+    "featured": false,
+    "importedAutomatically": true
+  },
+  {
+    "id": "com-kaajjo-libresudoku",
+    "packageName": "com.kaajjo.libresudoku",
+    "name": "LibreSudoku",
+    "nameAr": "LibreSudoku",
+    "developer": "kaajjo",
+    "description": "Libre-Sudoku is a Sudoku app for Android, built with Jetpack Compose and Material3. Features: Basic things such as pencil marks (notes), undo, game pause, board reset and give up (show solution) 9x9, 6x6 and 12x12 with 4 difficulties Zoom and pan the board in 12x12 2 input methods. Digit first and cell first 2 types of mistakes checking. First is detecting game rules violations and the second is checking with final solution Statistics and records. Best and average times, win streak, started/completed games count and win rate Saves. You can continue any uncompleted game whenever you want Many settings and customizations such as auto erase notes, remaining uses, identical numbers highlight, app themes and more Tutorials for game techniques (in progress) Custom sudoku (manually or from string). Supported game types: 9x9, 6x6, 12x12",
+    "descriptionAr": "Libre-Sudoku is a Sudoku app for Android, built with Jetpack Compose and Material3. Features: Basic things such as pencil marks (notes), undo, game pause, board reset and give up (show solution) 9x9, 6x6 and 12x12 with 4 difficulties Zoom and pan the board in 12x12 2 input methods. Digit first and cell first 2 types of mistakes checking. First is detecting game rules violations and the second is checking with final solution Statistics and records. Best and average times, win streak, started/completed games count and win rate Saves. You can continue any uncompleted game whenever you want Many settings and customizations such as auto erase notes, remaining uses, identical numbers highlight, app themes and more Tutorials for game techniques (in progress) Custom sudoku (manually or from string). Supported game types: 9x9, 6x6, 12x12",
+    "icon": "https://apt.izzysoft.de/fdroid/repo/com.kaajjo.libresudoku/en-US/icon.png",
+    "screenshots": [
+      "https://apt.izzysoft.de/fdroid/repo/com.kaajjo.libresudoku/en-US/phoneScreenshots/1.jpg",
+      "https://apt.izzysoft.de/fdroid/repo/com.kaajjo.libresudoku/en-US/phoneScreenshots/2.jpg",
+      "https://apt.izzysoft.de/fdroid/repo/com.kaajjo.libresudoku/en-US/phoneScreenshots/3.jpg",
+      "https://apt.izzysoft.de/fdroid/repo/com.kaajjo.libresudoku/en-US/phoneScreenshots/4.jpg",
+      "https://apt.izzysoft.de/fdroid/repo/com.kaajjo.libresudoku/en-US/phoneScreenshots/5.jpg",
+      "https://apt.izzysoft.de/fdroid/repo/com.kaajjo.libresudoku/en-US/phoneScreenshots/6.jpg"
+    ],
+    "category": "Casual",
+    "version": "2.0.2",
+    "fileSize": "3.9 MB",
+    "minimumAndroid": "Android 8.0 (API 26)",
+    "updatedAt": "2025-03-05T15:56:46.000Z",
+    "sourceName": "IzzyOnDroid",
+    "sourceUrl": "https://apt.izzysoft.de/packages/com.kaajjo.libresudoku/",
+    "storeUrl": "https://apt.izzysoft.de/packages/com.kaajjo.libresudoku/",
+    "downloadUrl": "https://apt.izzysoft.de/fdroid/repo/com.kaajjo.libresudoku_22.apk",
+    "alternativeDownloadUrl": "https://izzy.zw.is/fdroid/repo/com.kaajjo.libresudoku_22.apk",
+    "downloadUrls": [
+      "https://apt.izzysoft.de/fdroid/repo/com.kaajjo.libresudoku_22.apk",
+      "https://izzy.zw.is/fdroid/repo/com.kaajjo.libresudoku_22.apk",
+      "https://packages.codeberg.org/~izzy/fdroid/repo/com.kaajjo.libresudoku_22.apk",
+      "https://izzy.katastima.org/fdroid/repo/com.kaajjo.libresudoku_22.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -869,9 +1055,12 @@
     "sourceUrl": "https://f-droid.org/packages/org.lichess.mobileV2/",
     "storeUrl": "https://f-droid.org/packages/org.lichess.mobileV2/",
     "downloadUrl": "https://f-droid.org/repo/org.lichess.mobileV2_311003.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/org.lichess.mobileV2_311003.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/org.lichess.mobileV2_311003.apk"
+      "https://f-droid.org/repo/org.lichess.mobileV2_311003.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/org.lichess.mobileV2_311003.apk",
+      "https://ftp.agdsn.de/fdroid/repo/org.lichess.mobileV2_311003.apk",
+      "https://ftp.fau.de/fdroid/repo/org.lichess.mobileV2_311003.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -904,9 +1093,12 @@
     "sourceUrl": "https://f-droid.org/packages/net.minetest.minetest/",
     "storeUrl": "https://f-droid.org/packages/net.minetest.minetest/",
     "downloadUrl": "https://f-droid.org/repo/net.minetest.minetest_5180001.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/net.minetest.minetest_5180001.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/net.minetest.minetest_5180001.apk"
+      "https://f-droid.org/repo/net.minetest.minetest_5180001.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/net.minetest.minetest_5180001.apk",
+      "https://ftp.agdsn.de/fdroid/repo/net.minetest.minetest_5180001.apk",
+      "https://ftp.fau.de/fdroid/repo/net.minetest.minetest_5180001.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -937,9 +1129,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.sidhant.ludo/",
     "storeUrl": "https://f-droid.org/packages/com.sidhant.ludo/",
     "downloadUrl": "https://f-droid.org/repo/com.sidhant.ludo_63.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.ludo_63.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.sidhant.ludo_63.apk"
+      "https://f-droid.org/repo/com.sidhant.ludo_63.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.ludo_63.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.sidhant.ludo_63.apk",
+      "https://ftp.fau.de/fdroid/repo/com.sidhant.ludo_63.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -969,9 +1164,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.vortessence.mahjong/",
     "storeUrl": "https://f-droid.org/packages/com.vortessence.mahjong/",
     "downloadUrl": "https://f-droid.org/repo/com.vortessence.mahjong_10.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.vortessence.mahjong_10.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.vortessence.mahjong_10.apk"
+      "https://f-droid.org/repo/com.vortessence.mahjong_10.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.vortessence.mahjong_10.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.vortessence.mahjong_10.apk",
+      "https://ftp.fau.de/fdroid/repo/com.vortessence.mahjong_10.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1001,9 +1199,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.sidhant.mahjong/",
     "storeUrl": "https://f-droid.org/packages/com.sidhant.mahjong/",
     "downloadUrl": "https://f-droid.org/repo/com.sidhant.mahjong_20083.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.mahjong_20083.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.sidhant.mahjong_20083.apk"
+      "https://f-droid.org/repo/com.sidhant.mahjong_20083.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.mahjong_20083.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.sidhant.mahjong_20083.apk",
+      "https://ftp.fau.de/fdroid/repo/com.sidhant.mahjong_20083.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1033,9 +1234,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.sidhant.match3/",
     "storeUrl": "https://f-droid.org/packages/com.sidhant.match3/",
     "downloadUrl": "https://f-droid.org/repo/com.sidhant.match3_20173.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.match3_20173.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.sidhant.match3_20173.apk"
+      "https://f-droid.org/repo/com.sidhant.match3_20173.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.match3_20173.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.sidhant.match3_20173.apk",
+      "https://ftp.fau.de/fdroid/repo/com.sidhant.match3_20173.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1067,9 +1271,12 @@
     "sourceUrl": "https://f-droid.org/packages/cc.skysparkle.matewave/",
     "storeUrl": "https://f-droid.org/packages/cc.skysparkle.matewave/",
     "downloadUrl": "https://f-droid.org/repo/cc.skysparkle.matewave_12.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/cc.skysparkle.matewave_12.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/cc.skysparkle.matewave_12.apk"
+      "https://f-droid.org/repo/cc.skysparkle.matewave_12.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/cc.skysparkle.matewave_12.apk",
+      "https://ftp.agdsn.de/fdroid/repo/cc.skysparkle.matewave_12.apk",
+      "https://ftp.fau.de/fdroid/repo/cc.skysparkle.matewave_12.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1102,9 +1309,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.helddertierwelt.mentalmath/",
     "storeUrl": "https://f-droid.org/packages/com.helddertierwelt.mentalmath/",
     "downloadUrl": "https://f-droid.org/repo/com.helddertierwelt.mentalmath_31.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.helddertierwelt.mentalmath_31.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.helddertierwelt.mentalmath_31.apk"
+      "https://f-droid.org/repo/com.helddertierwelt.mentalmath_31.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.helddertierwelt.mentalmath_31.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.helddertierwelt.mentalmath_31.apk",
+      "https://ftp.fau.de/fdroid/repo/com.helddertierwelt.mentalmath_31.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1137,9 +1347,12 @@
     "sourceUrl": "https://f-droid.org/packages/io.anuke.mindustry/",
     "storeUrl": "https://f-droid.org/packages/io.anuke.mindustry/",
     "downloadUrl": "https://f-droid.org/repo/io.anuke.mindustry_1116.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/io.anuke.mindustry_1116.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/io.anuke.mindustry_1116.apk"
+      "https://f-droid.org/repo/io.anuke.mindustry_1116.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/io.anuke.mindustry_1116.apk",
+      "https://ftp.agdsn.de/fdroid/repo/io.anuke.mindustry_1116.apk",
+      "https://ftp.fau.de/fdroid/repo/io.anuke.mindustry_1116.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1169,9 +1382,12 @@
     "sourceUrl": "https://f-droid.org/packages/io.github.johnathan.minesweeper/",
     "storeUrl": "https://f-droid.org/packages/io.github.johnathan.minesweeper/",
     "downloadUrl": "https://f-droid.org/repo/io.github.johnathan.minesweeper_13.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/io.github.johnathan.minesweeper_13.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/io.github.johnathan.minesweeper_13.apk"
+      "https://f-droid.org/repo/io.github.johnathan.minesweeper_13.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/io.github.johnathan.minesweeper_13.apk",
+      "https://ftp.agdsn.de/fdroid/repo/io.github.johnathan.minesweeper_13.apk",
+      "https://ftp.fau.de/fdroid/repo/io.github.johnathan.minesweeper_13.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1204,9 +1420,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.dash1971.maia_chess/",
     "storeUrl": "https://f-droid.org/packages/com.dash1971.maia_chess/",
     "downloadUrl": "https://f-droid.org/repo/com.dash1971.maia_chess_84.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.dash1971.maia_chess_84.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.dash1971.maia_chess_84.apk"
+      "https://f-droid.org/repo/com.dash1971.maia_chess_84.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.dash1971.maia_chess_84.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.dash1971.maia_chess_84.apk",
+      "https://ftp.fau.de/fdroid/repo/com.dash1971.maia_chess_84.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1238,9 +1457,12 @@
     "sourceUrl": "https://f-droid.org/packages/de.moroway.oc/",
     "storeUrl": "https://f-droid.org/packages/de.moroway.oc/",
     "downloadUrl": "https://f-droid.org/repo/de.moroway.oc_110002.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/de.moroway.oc_110002.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/de.moroway.oc_110002.apk"
+      "https://f-droid.org/repo/de.moroway.oc_110002.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/de.moroway.oc_110002.apk",
+      "https://ftp.agdsn.de/fdroid/repo/de.moroway.oc_110002.apk",
+      "https://ftp.fau.de/fdroid/repo/de.moroway.oc_110002.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1273,9 +1495,50 @@
     "sourceUrl": "https://f-droid.org/packages/de.schliweb.moveapiece/",
     "storeUrl": "https://f-droid.org/packages/de.schliweb.moveapiece/",
     "downloadUrl": "https://f-droid.org/repo/de.schliweb.moveapiece_111004.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/de.schliweb.moveapiece_111004.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/de.schliweb.moveapiece_111004.apk"
+      "https://f-droid.org/repo/de.schliweb.moveapiece_111004.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/de.schliweb.moveapiece_111004.apk",
+      "https://ftp.agdsn.de/fdroid/repo/de.schliweb.moveapiece_111004.apk",
+      "https://ftp.fau.de/fdroid/repo/de.schliweb.moveapiece_111004.apk"
+    ],
+    "downloadPermission": "unknown",
+    "contentType": "game",
+    "featured": false,
+    "importedAutomatically": true
+  },
+  {
+    "id": "com-gelakinetic-mtgfam",
+    "packageName": "com.gelakinetic.mtgfam",
+    "name": "MTG Familiar",
+    "nameAr": "MTG Familiar",
+    "developer": "gelakinetic",
+    "description": "\"MTG Familiar\" is a collection of utilities for the \"Magic: The Gathering\" trading card game, including a searchable offline database of magic cards, life, poison & mana counters, a set of virtual dice, card image downloads, deck, trade and wishlist management, comprehensive offline rules and judge documents, and a timer for competitive play. \"Note:\" Card price look-ups fail in the F-Droid APK due to a missing API key . IzzyOnDroid hosts an APK with the API key . This APK comes from the project’s GitHub releases page and is the same APK as on Google Play. Switching between APKs from different repositories requires you to uninstall MTG Familiar first because the APKs use different digital signatures. To preserve your data, export it with the \"Save Data to SD\" button at the bottom of the menu before uninstalling and import it with the \"Load Data from SD\" after installing.",
+    "descriptionAr": "\"MTG Familiar\" is a collection of utilities for the \"Magic: The Gathering\" trading card game, including a searchable offline database of magic cards, life, poison & mana counters, a set of virtual dice, card image downloads, deck, trade and wishlist management, comprehensive offline rules and judge documents, and a timer for competitive play. \"Note:\" Card price look-ups fail in the F-Droid APK due to a missing API key . IzzyOnDroid hosts an APK with the API key . This APK comes from the project’s GitHub releases page and is the same APK as on Google Play. Switching between APKs from different repositories requires you to uninstall MTG Familiar first because the APKs use different digital signatures. To preserve your data, export it with the \"Save Data to SD\" button at the bottom of the menu before uninstalling and import it with the \"Load Data from SD\" after installing.",
+    "icon": "https://apt.izzysoft.de/fdroid/repo/com.gelakinetic.mtgfam/en-US/icon.png",
+    "screenshots": [
+      "https://apt.izzysoft.de/fdroid/repo/com.gelakinetic.mtgfam/en-US/phoneScreenshots/1.jpg",
+      "https://apt.izzysoft.de/fdroid/repo/com.gelakinetic.mtgfam/en-US/phoneScreenshots/2.jpg",
+      "https://apt.izzysoft.de/fdroid/repo/com.gelakinetic.mtgfam/en-US/phoneScreenshots/3.jpg",
+      "https://apt.izzysoft.de/fdroid/repo/com.gelakinetic.mtgfam/en-US/phoneScreenshots/4.jpg",
+      "https://apt.izzysoft.de/fdroid/repo/com.gelakinetic.mtgfam/en-US/phoneScreenshots/5.jpg",
+      "https://apt.izzysoft.de/fdroid/repo/com.gelakinetic.mtgfam/en-US/phoneScreenshots/6.jpg"
+    ],
+    "category": "Casual",
+    "version": "3.9.17",
+    "fileSize": "34.4 MB",
+    "minimumAndroid": "Android 6.0 (API 23)",
+    "updatedAt": "2026-09-23T18:38:25.000Z",
+    "sourceName": "IzzyOnDroid",
+    "sourceUrl": "https://apt.izzysoft.de/packages/com.gelakinetic.mtgfam/",
+    "storeUrl": "https://apt.izzysoft.de/packages/com.gelakinetic.mtgfam/",
+    "downloadUrl": "https://apt.izzysoft.de/fdroid/repo/com.gelakinetic.mtgfam_100.apk",
+    "alternativeDownloadUrl": "https://izzy.zw.is/fdroid/repo/com.gelakinetic.mtgfam_100.apk",
+    "downloadUrls": [
+      "https://apt.izzysoft.de/fdroid/repo/com.gelakinetic.mtgfam_100.apk",
+      "https://izzy.zw.is/fdroid/repo/com.gelakinetic.mtgfam_100.apk",
+      "https://packages.codeberg.org/~izzy/fdroid/repo/com.gelakinetic.mtgfam_100.apk",
+      "https://izzy.katastima.org/fdroid/repo/com.gelakinetic.mtgfam_100.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1305,9 +1568,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.bombfork.opensecretsanta/",
     "storeUrl": "https://f-droid.org/packages/com.bombfork.opensecretsanta/",
     "downloadUrl": "https://f-droid.org/repo/com.bombfork.opensecretsanta_6.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.bombfork.opensecretsanta_6.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.bombfork.opensecretsanta_6.apk"
+      "https://f-droid.org/repo/com.bombfork.opensecretsanta_6.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.bombfork.opensecretsanta_6.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.bombfork.opensecretsanta_6.apk",
+      "https://ftp.fau.de/fdroid/repo/com.bombfork.opensecretsanta_6.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1340,9 +1606,12 @@
     "sourceUrl": "https://f-droid.org/packages/org.moire.opensudoku/",
     "storeUrl": "https://f-droid.org/packages/org.moire.opensudoku/",
     "downloadUrl": "https://f-droid.org/repo/org.moire.opensudoku_20261131.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/org.moire.opensudoku_20261131.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/org.moire.opensudoku_20261131.apk"
+      "https://f-droid.org/repo/org.moire.opensudoku_20261131.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/org.moire.opensudoku_20261131.apk",
+      "https://ftp.agdsn.de/fdroid/repo/org.moire.opensudoku_20261131.apk",
+      "https://ftp.fau.de/fdroid/repo/org.moire.opensudoku_20261131.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1372,9 +1641,12 @@
     "sourceUrl": "https://f-droid.org/packages/org.opensgolf.game/",
     "storeUrl": "https://f-droid.org/packages/org.opensgolf.game/",
     "downloadUrl": "https://f-droid.org/repo/org.opensgolf.game_883.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/org.opensgolf.game_883.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/org.opensgolf.game_883.apk"
+      "https://f-droid.org/repo/org.opensgolf.game_883.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/org.opensgolf.game_883.apk",
+      "https://ftp.agdsn.de/fdroid/repo/org.opensgolf.game_883.apk",
+      "https://ftp.fau.de/fdroid/repo/org.opensgolf.game_883.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1407,9 +1679,12 @@
     "sourceUrl": "https://f-droid.org/packages/io.github.all3f0r1.oubliettes/",
     "storeUrl": "https://f-droid.org/packages/io.github.all3f0r1.oubliettes/",
     "downloadUrl": "https://f-droid.org/repo/io.github.all3f0r1.oubliettes_16.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/io.github.all3f0r1.oubliettes_16.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/io.github.all3f0r1.oubliettes_16.apk"
+      "https://f-droid.org/repo/io.github.all3f0r1.oubliettes_16.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/io.github.all3f0r1.oubliettes_16.apk",
+      "https://ftp.agdsn.de/fdroid/repo/io.github.all3f0r1.oubliettes_16.apk",
+      "https://ftp.fau.de/fdroid/repo/io.github.all3f0r1.oubliettes_16.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1442,9 +1717,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.planes.android/",
     "storeUrl": "https://f-droid.org/packages/com.planes.android/",
     "downloadUrl": "https://f-droid.org/repo/com.planes.android_42.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.planes.android_42.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.planes.android_42.apk"
+      "https://f-droid.org/repo/com.planes.android_42.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.planes.android_42.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.planes.android_42.apk",
+      "https://ftp.fau.de/fdroid/repo/com.planes.android_42.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1477,9 +1755,12 @@
     "sourceUrl": "https://f-droid.org/packages/org.playhex.twa/",
     "storeUrl": "https://f-droid.org/packages/org.playhex.twa/",
     "downloadUrl": "https://f-droid.org/repo/org.playhex.twa_2026111700.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/org.playhex.twa_2026111700.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/org.playhex.twa_2026111700.apk"
+      "https://f-droid.org/repo/org.playhex.twa_2026111700.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/org.playhex.twa_2026111700.apk",
+      "https://ftp.agdsn.de/fdroid/repo/org.playhex.twa_2026111700.apk",
+      "https://ftp.fau.de/fdroid/repo/org.playhex.twa_2026111700.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1512,9 +1793,12 @@
     "sourceUrl": "https://f-droid.org/packages/dev.pocketfoundry/",
     "storeUrl": "https://f-droid.org/packages/dev.pocketfoundry/",
     "downloadUrl": "https://f-droid.org/repo/dev.pocketfoundry_91.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/dev.pocketfoundry_91.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/dev.pocketfoundry_91.apk"
+      "https://f-droid.org/repo/dev.pocketfoundry_91.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/dev.pocketfoundry_91.apk",
+      "https://ftp.agdsn.de/fdroid/repo/dev.pocketfoundry_91.apk",
+      "https://ftp.fau.de/fdroid/repo/dev.pocketfoundry_91.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1547,9 +1831,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.sidhant.puzzle/",
     "storeUrl": "https://f-droid.org/packages/com.sidhant.puzzle/",
     "downloadUrl": "https://f-droid.org/repo/com.sidhant.puzzle_353.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.puzzle_353.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.sidhant.puzzle_353.apk"
+      "https://f-droid.org/repo/com.sidhant.puzzle_353.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.puzzle_353.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.sidhant.puzzle_353.apk",
+      "https://ftp.fau.de/fdroid/repo/com.sidhant.puzzle_353.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1582,9 +1869,12 @@
     "sourceUrl": "https://f-droid.org/packages/io.github.munzzyy.puzzlepress/",
     "storeUrl": "https://f-droid.org/packages/io.github.munzzyy.puzzlepress/",
     "downloadUrl": "https://f-droid.org/repo/io.github.munzzyy.puzzlepress_10201.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/io.github.munzzyy.puzzlepress_10201.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/io.github.munzzyy.puzzlepress_10201.apk"
+      "https://f-droid.org/repo/io.github.munzzyy.puzzlepress_10201.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/io.github.munzzyy.puzzlepress_10201.apk",
+      "https://ftp.agdsn.de/fdroid/repo/io.github.munzzyy.puzzlepress_10201.apk",
+      "https://ftp.fau.de/fdroid/repo/io.github.munzzyy.puzzlepress_10201.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1617,9 +1907,12 @@
     "sourceUrl": "https://f-droid.org/packages/org.lufebe16.pysolfc/",
     "storeUrl": "https://f-droid.org/packages/org.lufebe16.pysolfc/",
     "downloadUrl": "https://f-droid.org/repo/org.lufebe16.pysolfc_102430700.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/org.lufebe16.pysolfc_102430700.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/org.lufebe16.pysolfc_102430700.apk"
+      "https://f-droid.org/repo/org.lufebe16.pysolfc_102430700.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/org.lufebe16.pysolfc_102430700.apk",
+      "https://ftp.agdsn.de/fdroid/repo/org.lufebe16.pysolfc_102430700.apk",
+      "https://ftp.fau.de/fdroid/repo/org.lufebe16.pysolfc_102430700.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1652,9 +1945,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.quietgrid.app/",
     "storeUrl": "https://f-droid.org/packages/com.quietgrid.app/",
     "downloadUrl": "https://f-droid.org/repo/com.quietgrid.app_45.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.quietgrid.app_45.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.quietgrid.app_45.apk"
+      "https://f-droid.org/repo/com.quietgrid.app_45.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.quietgrid.app_45.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.quietgrid.app_45.apk",
+      "https://ftp.fau.de/fdroid/repo/com.quietgrid.app_45.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1687,9 +1983,12 @@
     "sourceUrl": "https://f-droid.org/packages/de.happybuers.rechenzettel/",
     "storeUrl": "https://f-droid.org/packages/de.happybuers.rechenzettel/",
     "downloadUrl": "https://f-droid.org/repo/de.happybuers.rechenzettel_2091.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/de.happybuers.rechenzettel_2091.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/de.happybuers.rechenzettel_2091.apk"
+      "https://f-droid.org/repo/de.happybuers.rechenzettel_2091.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/de.happybuers.rechenzettel_2091.apk",
+      "https://ftp.agdsn.de/fdroid/repo/de.happybuers.rechenzettel_2091.apk",
+      "https://ftp.fau.de/fdroid/repo/de.happybuers.rechenzettel_2091.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1719,9 +2018,12 @@
     "sourceUrl": "https://f-droid.org/packages/io.github.cuso4deposit.regexcrossword/",
     "storeUrl": "https://f-droid.org/packages/io.github.cuso4deposit.regexcrossword/",
     "downloadUrl": "https://f-droid.org/repo/io.github.cuso4deposit.regexcrossword_7.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/io.github.cuso4deposit.regexcrossword_7.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/io.github.cuso4deposit.regexcrossword_7.apk"
+      "https://f-droid.org/repo/io.github.cuso4deposit.regexcrossword_7.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/io.github.cuso4deposit.regexcrossword_7.apk",
+      "https://ftp.agdsn.de/fdroid/repo/io.github.cuso4deposit.regexcrossword_7.apk",
+      "https://ftp.fau.de/fdroid/repo/io.github.cuso4deposit.regexcrossword_7.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1751,9 +2053,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.sidhant.screwjam/",
     "storeUrl": "https://f-droid.org/packages/com.sidhant.screwjam/",
     "downloadUrl": "https://f-droid.org/repo/com.sidhant.screwjam_103.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.screwjam_103.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.sidhant.screwjam_103.apk"
+      "https://f-droid.org/repo/com.sidhant.screwjam_103.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.screwjam_103.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.sidhant.screwjam_103.apk",
+      "https://ftp.fau.de/fdroid/repo/com.sidhant.screwjam_103.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1786,10 +2091,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.shatteredpixel.shatteredpixeldungeon/",
     "storeUrl": "https://f-droid.org/packages/com.shatteredpixel.shatteredpixeldungeon/",
     "downloadUrl": "https://f-droid.org/repo/com.shatteredpixel.shatteredpixeldungeon_931.apk",
-    "alternativeDownloadUrl": "https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.3/ShatteredPD-v4.0.3-Android.apk",
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.shatteredpixel.shatteredpixeldungeon_931.apk",
     "downloadUrls": [
       "https://f-droid.org/repo/com.shatteredpixel.shatteredpixeldungeon_931.apk",
-      "https://github.com/00-Evan/shattered-pixel-dungeon/releases/download/v4.0.3/ShatteredPD-v4.0.3-Android.apk"
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.shatteredpixel.shatteredpixeldungeon_931.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.shatteredpixel.shatteredpixeldungeon_931.apk",
+      "https://ftp.fau.de/fdroid/repo/com.shatteredpixel.shatteredpixeldungeon_931.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1820,9 +2127,12 @@
     "sourceUrl": "https://f-droid.org/packages/io.github.jens_3.socialdeductiongame/",
     "storeUrl": "https://f-droid.org/packages/io.github.jens_3.socialdeductiongame/",
     "downloadUrl": "https://f-droid.org/repo/io.github.jens_3.socialdeductiongame_4.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/io.github.jens_3.socialdeductiongame_4.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/io.github.jens_3.socialdeductiongame_4.apk"
+      "https://f-droid.org/repo/io.github.jens_3.socialdeductiongame_4.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/io.github.jens_3.socialdeductiongame_4.apk",
+      "https://ftp.agdsn.de/fdroid/repo/io.github.jens_3.socialdeductiongame_4.apk",
+      "https://ftp.fau.de/fdroid/repo/io.github.jens_3.socialdeductiongame_4.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1855,9 +2165,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.dataespresso.squarechess/",
     "storeUrl": "https://f-droid.org/packages/com.dataespresso.squarechess/",
     "downloadUrl": "https://f-droid.org/repo/com.dataespresso.squarechess_19.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.dataespresso.squarechess_19.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.dataespresso.squarechess_19.apk"
+      "https://f-droid.org/repo/com.dataespresso.squarechess_19.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.dataespresso.squarechess_19.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.dataespresso.squarechess_19.apk",
+      "https://ftp.fau.de/fdroid/repo/com.dataespresso.squarechess_19.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1885,9 +2198,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.tacticmaster/",
     "storeUrl": "https://f-droid.org/packages/com.tacticmaster/",
     "downloadUrl": "https://f-droid.org/repo/com.tacticmaster_45.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.tacticmaster_45.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.tacticmaster_45.apk"
+      "https://f-droid.org/repo/com.tacticmaster_45.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.tacticmaster_45.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.tacticmaster_45.apk",
+      "https://ftp.fau.de/fdroid/repo/com.tacticmaster_45.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1917,9 +2233,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.sidhant.tents/",
     "storeUrl": "https://f-droid.org/packages/com.sidhant.tents/",
     "downloadUrl": "https://f-droid.org/repo/com.sidhant.tents_63.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.tents_63.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.sidhant.tents_63.apk"
+      "https://f-droid.org/repo/com.sidhant.tents_63.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.sidhant.tents_63.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.sidhant.tents_63.apk",
+      "https://ftp.fau.de/fdroid/repo/com.sidhant.tents_63.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1952,9 +2271,12 @@
     "sourceUrl": "https://f-droid.org/packages/net.vantulder.tessel/",
     "storeUrl": "https://f-droid.org/packages/net.vantulder.tessel/",
     "downloadUrl": "https://f-droid.org/repo/net.vantulder.tessel_10024.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/net.vantulder.tessel_10024.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/net.vantulder.tessel_10024.apk"
+      "https://f-droid.org/repo/net.vantulder.tessel_10024.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/net.vantulder.tessel_10024.apk",
+      "https://ftp.agdsn.de/fdroid/repo/net.vantulder.tessel_10024.apk",
+      "https://ftp.fau.de/fdroid/repo/net.vantulder.tessel_10024.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -1985,9 +2307,12 @@
     "sourceUrl": "https://f-droid.org/packages/io.github.acidefluorhydrique.carrot/",
     "storeUrl": "https://f-droid.org/packages/io.github.acidefluorhydrique.carrot/",
     "downloadUrl": "https://f-droid.org/repo/io.github.acidefluorhydrique.carrot_12.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/io.github.acidefluorhydrique.carrot_12.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/io.github.acidefluorhydrique.carrot_12.apk"
+      "https://f-droid.org/repo/io.github.acidefluorhydrique.carrot_12.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/io.github.acidefluorhydrique.carrot_12.apk",
+      "https://ftp.agdsn.de/fdroid/repo/io.github.acidefluorhydrique.carrot_12.apk",
+      "https://ftp.fau.de/fdroid/repo/io.github.acidefluorhydrique.carrot_12.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -2016,9 +2341,12 @@
     "sourceUrl": "https://f-droid.org/packages/ch.tichu.counter/",
     "storeUrl": "https://f-droid.org/packages/ch.tichu.counter/",
     "downloadUrl": "https://f-droid.org/repo/ch.tichu.counter_16.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/ch.tichu.counter_16.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/ch.tichu.counter_16.apk"
+      "https://f-droid.org/repo/ch.tichu.counter_16.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/ch.tichu.counter_16.apk",
+      "https://ftp.agdsn.de/fdroid/repo/ch.tichu.counter_16.apk",
+      "https://ftp.fau.de/fdroid/repo/ch.tichu.counter_16.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -2047,9 +2375,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.torchclient.game/",
     "storeUrl": "https://f-droid.org/packages/com.torchclient.game/",
     "downloadUrl": "https://f-droid.org/repo/com.torchclient.game_11.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.torchclient.game_11.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.torchclient.game_11.apk"
+      "https://f-droid.org/repo/com.torchclient.game_11.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.torchclient.game_11.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.torchclient.game_11.apk",
+      "https://ftp.fau.de/fdroid/repo/com.torchclient.game_11.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -2080,9 +2411,12 @@
     "sourceUrl": "https://f-droid.org/packages/io.github.zk_haunt.twistcubee/",
     "storeUrl": "https://f-droid.org/packages/io.github.zk_haunt.twistcubee/",
     "downloadUrl": "https://f-droid.org/repo/io.github.zk_haunt.twistcubee_4.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/io.github.zk_haunt.twistcubee_4.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/io.github.zk_haunt.twistcubee_4.apk"
+      "https://f-droid.org/repo/io.github.zk_haunt.twistcubee_4.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/io.github.zk_haunt.twistcubee_4.apk",
+      "https://ftp.agdsn.de/fdroid/repo/io.github.zk_haunt.twistcubee_4.apk",
+      "https://ftp.fau.de/fdroid/repo/io.github.zk_haunt.twistcubee_4.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -2115,9 +2449,12 @@
     "sourceUrl": "https://f-droid.org/packages/com.unciv.app/",
     "storeUrl": "https://f-droid.org/packages/com.unciv.app/",
     "downloadUrl": "https://f-droid.org/repo/com.unciv.app_1289.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/com.unciv.app_1289.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/com.unciv.app_1289.apk"
+      "https://f-droid.org/repo/com.unciv.app_1289.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/com.unciv.app_1289.apk",
+      "https://ftp.agdsn.de/fdroid/repo/com.unciv.app_1289.apk",
+      "https://ftp.fau.de/fdroid/repo/com.unciv.app_1289.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",
@@ -2149,9 +2486,12 @@
     "sourceUrl": "https://f-droid.org/packages/studio.coldstream.waste_works/",
     "storeUrl": "https://f-droid.org/packages/studio.coldstream.waste_works/",
     "downloadUrl": "https://f-droid.org/repo/studio.coldstream.waste_works_233.apk",
-    "alternativeDownloadUrl": null,
+    "alternativeDownloadUrl": "https://fdroid.tetaneutral.net/fdroid/repo/studio.coldstream.waste_works_233.apk",
     "downloadUrls": [
-      "https://f-droid.org/repo/studio.coldstream.waste_works_233.apk"
+      "https://f-droid.org/repo/studio.coldstream.waste_works_233.apk",
+      "https://fdroid.tetaneutral.net/fdroid/repo/studio.coldstream.waste_works_233.apk",
+      "https://ftp.agdsn.de/fdroid/repo/studio.coldstream.waste_works_233.apk",
+      "https://ftp.fau.de/fdroid/repo/studio.coldstream.waste_works_233.apk"
     ],
     "downloadPermission": "unknown",
     "contentType": "game",

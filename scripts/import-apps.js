@@ -384,6 +384,16 @@ function normalizeFdroidEntry(packageName, pkg, cfg, maxScreenshots = 6) {
   const directApkUrl = (apkFileName && cfg.repoBaseUrl)
     ? `${cfg.repoBaseUrl.replace(/\/$/, '')}/${apkFileName.replace(/^\//, '')}`
     : null;
+  const repoMirrors = Array.isArray(cfg._mirrors) ? cfg._mirrors : [];
+  const mirrorUrls = [];
+  if (apkFileName) {
+    for (const m of repoMirrors) {
+      const mu = `${m.replace(/\/$/, '')}/${apkFileName.replace(/^\//, '')}`;
+      if (isValidUrl(mu) && mu !== directApkUrl) mirrorUrls.push(mu);
+      if (mirrorUrls.length >= 4) break;
+    }
+  }
+  const allUrls = [directApkUrl, ...mirrorUrls].filter(u => u && isValidUrl(u)).slice(0, 5);
   const record = {
     id: slugify(packageName, `fdroid-${shortHash(packageName)}`),
     packageName,
@@ -399,12 +409,12 @@ function normalizeFdroidEntry(packageName, pkg, cfg, maxScreenshots = 6) {
     fileSize,
     minimumAndroid,
     updatedAt,
-    sourceName: 'F-Droid',
+    sourceName: cfg.name || 'F-Droid',
     sourceUrl: pageUrl,
     storeUrl: pageUrl,
-    downloadUrl: (directApkUrl && isValidUrl(directApkUrl)) ? directApkUrl : null,
-    alternativeDownloadUrl: null,
-    downloadUrls: [],
+    downloadUrl: allUrls[0] || null,
+    alternativeDownloadUrl: allUrls[1] || null,
+    downloadUrls: allUrls,
     downloadPermission: 'unknown',
     contentType,
     featured: false,
@@ -416,6 +426,10 @@ function normalizeFdroidEntry(packageName, pkg, cfg, maxScreenshots = 6) {
 async function fetchFdroid(cfg, settings, limit) {
   const res = await fetchWithRetry(cfg.indexUrl, {}, settings);
   const data = await res.json();
+  // Extract official https mirrors for 5-source redundancy (primary + up to 4 mirrors)
+  const rawMirrors = Array.isArray(data?.repo?.mirrors) ? data.repo.mirrors : [];
+  const httpsMirrors = rawMirrors.map(m => m?.url).filter(u => typeof u === 'string' && u.startsWith('https://')).slice(0, 4);
+  cfg = { ...cfg, _mirrors: httpsMirrors };
   const packages = data?.packages;
   if (!packages || typeof packages !== 'object') {
     throw new Error('F-Droid index-v2.json has no packages object');
@@ -730,34 +744,60 @@ async function main() {
   }
 
   await runSource('fdroid', 'F-Droid', (cfg) => fetchFdroid(cfg, settings, args.limit));
+  await runSource('izzyondroid', 'IzzyOnDroid', (cfg) => fetchFdroid(cfg, settings, args.limit));
   await runSource('github', 'GitHub', (cfg) => fetchGithub(cfg, settings));
+  await runSource('fdroidArchive', 'F-Droid Archive', (cfg) => fetchFdroid(cfg, settings, args.limit));
   await runSource('officialFeeds', 'Official developer feeds', (cfg) => fetchOfficialFeeds(cfg, settings));
 
-  // Build alternative download URLs for multi-source redundancy (don't depend on single source)
-  const fdroidBySlug = new Map();
-  const githubBySlug = new Map();
-  for (const rec of (incomingBySource.get('F-Droid')?.records || [])) {
-    if (rec.downloadUrl) fdroidBySlug.set(slugify(rec.name), rec.downloadUrl);
+  // Build 5-source redundancy: keep per-package mirrors (primary + up to 4 https mirrors) and merge GitHub URLs only where app names match (avoid cross-contamination of different packages with similar names)
+  // Per-package mirrors are already built in fetchFdroid via downloadUrls (primary + mirrors). Here we only merge GitHub <-> F-Droid/Izzy where slug matches.
+  const nameSlugToFdroidUrls = new Map(); // slug(name) -> Set of F-Droid/Izzy urls
+  for (const [sourceName, data] of incomingBySource.entries()) {
+    if (!data.ok) continue;
+    if (sourceName !== 'F-Droid' && sourceName !== 'IzzyOnDroid' && sourceName !== 'F-Droid Archive') continue;
+    for (const rec of data.records) {
+      const slug = slugify(rec.name);
+      if (!nameSlugToFdroidUrls.has(slug)) nameSlugToFdroidUrls.set(slug, new Set());
+      const set = nameSlugToFdroidUrls.get(slug);
+      for (const u of (rec.downloadUrls || [])) if (u && isValidUrl(u)) set.add(u);
+      if (rec.downloadUrl) set.add(rec.downloadUrl);
+    }
   }
-  for (const rec of (incomingBySource.get('GitHub')?.records || [])) {
-    if (rec.downloadUrl) githubBySlug.set(slugify(rec.name), rec.downloadUrl);
+  const nameSlugToGithubUrls = new Map();
+  for (const [sourceName, data] of incomingBySource.entries()) {
+    if (!data.ok || sourceName !== 'GitHub') continue;
+    for (const rec of data.records) {
+      const slug = slugify(rec.name);
+      if (!nameSlugToGithubUrls.has(slug)) nameSlugToGithubUrls.set(slug, new Set());
+      const set = nameSlugToGithubUrls.get(slug);
+      for (const u of (rec.downloadUrls || [])) if (u && isValidUrl(u)) set.add(u);
+      if (rec.downloadUrl) set.add(rec.downloadUrl);
+    }
   }
+  // Merge GitHub urls into matching F-Droid/Izzy records and vice versa (cap 5)
   for (const [sourceName, data] of incomingBySource.entries()) {
     if (!data.ok) continue;
     for (const rec of data.records) {
       const slug = slugify(rec.name);
-      if (sourceName === 'F-Droid' && githubBySlug.has(slug)) {
-        const alt = githubBySlug.get(slug);
-        if (alt && alt !== rec.downloadUrl) rec.alternativeDownloadUrl = alt;
-        else rec.alternativeDownloadUrl = null;
-      } else if (sourceName === 'GitHub' && fdroidBySlug.has(slug)) {
-        const alt = fdroidBySlug.get(slug);
-        if (alt && alt !== rec.downloadUrl) rec.alternativeDownloadUrl = alt;
-        else rec.alternativeDownloadUrl = null;
-      } else {
-        rec.alternativeDownloadUrl = null;
+      let extra = new Set();
+      if ((sourceName === 'F-Droid' || sourceName === 'IzzyOnDroid' || sourceName === 'F-Droid Archive') && nameSlugToGithubUrls.has(slug)) {
+        extra = nameSlugToGithubUrls.get(slug);
+      } else if (sourceName === 'GitHub' && nameSlugToFdroidUrls.has(slug)) {
+        extra = nameSlugToFdroidUrls.get(slug);
       }
-      rec.downloadUrls = [rec.downloadUrl, rec.alternativeDownloadUrl].filter(Boolean);
+      if (extra.size) {
+        const merged = [...new Set([...(rec.downloadUrls || []), ...extra])].slice(0, 5);
+        // keep its own primary first
+        const ordered = [];
+        if (rec.downloadUrl && merged.includes(rec.downloadUrl)) ordered.push(rec.downloadUrl);
+        for (const u of merged) if (!ordered.includes(u)) ordered.push(u);
+        rec.downloadUrls = ordered.slice(0, 5);
+        rec.downloadUrl = rec.downloadUrls[0] || null;
+        rec.alternativeDownloadUrl = rec.downloadUrls[1] || null;
+      } else {
+        // ensure cap 5 even if no merge (mirrors already capped)
+        if (rec.downloadUrls) rec.downloadUrls = rec.downloadUrls.slice(0, 5);
+      }
     }
   }
 
