@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DroidZone — Apps</title>
+<meta name="description" content="Browse Android apps on DroidZone — automatically updated from F-Droid and GitHub.">
+<meta property="og:title" content="DroidZone — Apps">
+<meta property="og:description" content="Browse Android apps, updated daily from official open sources.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0b7a3e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="apps">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html">Droid<span>Zone</span></a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="index.html" data-i18n="home">Home</a>
+      <a href="apps.html" class="active" data-i18n="apps">Apps</a>
+      <a href="games.html" data-i18n="games">Games</a>
+    </nav>
+    <div class="header-actions">
+      <form id="header-search-form" class="search-box" role="search">
+        <input id="header-search" type="search" data-i18n-ph="searchPlaceholder" placeholder="Search apps, games, developers…" aria-label="Search">
+        <button class="btn btn-sm" type="submit" data-i18n="search">Search</button>
+      </form>
+      <button id="lang-toggle" class="btn icon-btn" type="button" aria-label="Language">عربي</button>
+      <button id="theme-toggle" class="btn icon-btn" type="button" aria-label="Theme">🌙</button>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <h1 data-i18n="apps">Apps</h1>
+  <div class="toolbar">
+    <input id="filter-search" type="search" data-i18n-ph="searchPlaceholder" placeholder="Search apps, games, developers…" aria-label="Search">
+    <label><span data-i18n="sort">Sort</span>
+      <select id="sort">
+        <option value="newest" data-i18n="sortNewest">Newest first</option>
+        <option value="oldest" data-i18n="sortOldest">Oldest first</option>
+        <option value="name" data-i18n="sortName">Name A–Z</option>
+      </select>
+    </label>
+    <span id="count" class="count-label"></span>
+  </div>
+  <div id="chips" class="chips" role="group" aria-label="Categories"></div>
+  <div id="grid" class="grid"><div class="empty loading">Loading…</div></div>
+  <div class="load-more-wrap"><button id="load-more" class="btn" type="button" data-i18n="loadMore">Load more</button></div>
+
+  <div class="ad-slot" aria-hidden="true"><!-- Ad placement: paste your ad network code here --><span>Advertisement</span></div>
+
+  <section class="section" aria-labelledby="status-h">
+    <div class="section-head"><h2 id="status-h" data-i18n="importStatus">Import status</h2></div>
+    <div id="status-grid" class="status-grid"><div class="empty loading">Loading…</div></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><strong>DroidZone</strong> — <span data-i18n="footerNote">البيانات من F-Droid وGitHub. لا تُستضاف هنا ملفات APK.</span></div>
+      <div><a href="index.html" data-i18n="home">الرئيسية</a> · <a href="games.html" data-i18n="games">الألعاب</a></div>
+    </div>
+    <div class="footer-links">
+      <a href="about.html" data-i18n="about">من نحن</a>
+      <a href="contact.html" data-i18n="contact">اتصل بنا</a>
+      <a href="privacy.html" data-i18n="privacy">سياسة الخصوصية</a>
+      <a href="terms.html" data-i18n="terms">الشروط والأحكام</a>
+      <a href="disclaimer.html" data-i18n="disclaimer">إخلاء المسؤولية</a>
+      <a href="dmca.html" data-i18n="dmca">DMCA</a>
+    </div>
+    <div class="footer-copy">© 2026 DroidZone — <span data-i18n="allRights">جميع الحقوق محفوظة.</span></div>
+  </div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

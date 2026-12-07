@@ -1,0 +1,28 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "DroidZone sources configuration",
+  "type": "object",
+  "required": ["sources"],
+  "properties": {
+    "version": { "type": "number" },
+    "description": { "type": "string" },
+    "settings": {
+      "type": "object",
+      "properties": {
+        "maxPackagesPerSource": { "type": "number" },
+        "maxScreenshots": { "type": "number" },
+        "requestTimeoutMs": { "type": "number" },
+        "maxRetries": { "type": "number" },
+        "userAgent": { "type": "string" }
+      }
+    },
+    "sources": {
+      "type": "object",
+      "properties": {
+        "fdroid": { "type": "object" },
+        "github": { "type": "object" },
+        "officialFeeds": { "type": "object" }
+      }
+    }
+  }
+}

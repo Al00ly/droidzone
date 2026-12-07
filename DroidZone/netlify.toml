@@ -1,0 +1,6 @@
+# Netlify config — static site, no build step.
+# Connect this repo in Netlify (New site from Git). Publish directory is "."
+# and build command is empty. GitHub Actions pushes trigger redeploys automatically.
+[build]
+  publish = "."
+  command = ""

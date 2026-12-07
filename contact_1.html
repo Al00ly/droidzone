@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DroidZone — اتصل بنا / Contact</title>
+<meta name="description" content="تواصل مع فريق DroidZone — للإبلاغ عن مشكلة أو اقتراح أو طلب إزالة محتوى.">
+<meta property="og:title" content="DroidZone — اتصل بنا / Contact">
+<meta name="theme-color" content="#0b7a3e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="contact">
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html">Droid<span>Zone</span></a>
+    <nav class="main-nav">
+      <a href="index.html" data-i18n="home">الرئيسية</a>
+      <a href="apps.html" data-i18n="apps">التطبيقات</a>
+      <a href="games.html" data-i18n="games">الألعاب</a>
+    </nav>
+    <div class="header-actions">
+      <form id="header-search-form" class="search-box" role="search">
+        <input id="header-search" type="search" data-i18n-ph="searchPlaceholder" placeholder="ابحث عن تطبيقات وألعاب ومطورين…" aria-label="Search">
+        <button class="btn btn-sm" type="submit" data-i18n="search">بحث</button>
+      </form>
+      <button id="lang-toggle" class="btn icon-btn" type="button">EN</button>
+      <button id="theme-toggle" class="btn icon-btn" type="button">🌙</button>
+    </div>
+  </div>
+</header>
+
+<main class="container page-content">
+  <h1>اتصل بنا / Contact Us</h1>
+  <div class="bilingual">
+    <section class="bilingual-section" lang="ar" dir="rtl">
+      <h2>تواصل معنا</h2>
+      <p>يسعدنا تواصلك للإبلاغ عن خطأ، أو اقتراح تحسين، أو طلب إزالة محتوى يخصك. نرد عادة خلال 24–72 ساعة.</p>
+      <ul>
+        <li>للإبلاغ عن محتوى ينتهك حقوقك: استخدم صفحة <a href="dmca.html">DMCA</a> مع التفاصيل المطلوبة.</li>
+        <li>للاستفسارات العامة: راسلنا عبر النموذج أدناه أو عبر البريد.</li>
+      </ul>
+      <p><strong>البريد:</strong> <a href="mailto:contact@droidzone.example">contact@droidzone.example</a> (استبدله ببريدك الحقيقي عند النشر)</p>
+
+      <form class="contact-form" onsubmit="return false">
+        <label>الاسم<input type="text" name="name" placeholder="اسمك"></label>
+        <label>البريد الإلكتروني<input type="email" name="email" placeholder="you@example.com" required></label>
+        <label>الموضوع
+          <select name="subject">
+            <option>اقتراح</option>
+            <option>إبلاغ عن خطأ</option>
+            <option>طلب إزالة محتوى</option>
+            <option>استفسار عام</option>
+          </select>
+        </label>
+        <label>الرسالة<textarea name="message" placeholder="اكتب رسالتك هنا..."></textarea></label>
+        <button class="btn btn-primary" type="submit">إرسال</button>
+        <p style="color:var(--muted);font-size:.85rem">هذا نموذج تجريبي يعمل محليًا. لاستقبال الرسائل فعليًا، اربطه بخدمة نماذج مثل Formspree أو Netlify Forms (مجانية).</p>
+      </form>
+
+      <h2>اقتراح إضافة مصدر</h2>
+      <p>إذا كنت مطورًا ولديك خلاصة رسمية تسمح بالوصول الآلي، يمكنك اقتراحها وسنضيفها بعد المراجعة في <code>scripts/sources.json</code>.</p>
+    </section>
+
+    <section class="bilingual-section" lang="en" dir="ltr">
+      <h2>Contact Us</h2>
+      <p>Reach out to report an issue, suggest an improvement, or request content removal. We usually reply within 24–72 hours.</p>
+      <ul>
+        <li>For copyright issues: please use the <a href="dmca.html">DMCA</a> page with the required details.</li>
+        <li>For general inquiries: use the form below or email us.</li>
+      </ul>
+      <p><strong>Email:</strong> <a href="mailto:contact@droidzone.example">contact@droidzone.example</a> (replace with your real address when deploying)</p>
+
+      <form class="contact-form" onsubmit="return false">
+        <label>Name<input type="text" name="name" placeholder="Your name"></label>
+        <label>Email<input type="email" name="email" placeholder="you@example.com" required></label>
+        <label>Subject
+          <select name="subject">
+            <option>Suggestion</option>
+            <option>Bug report</option>
+            <option>Removal request</option>
+            <option>General question</option>
+          </select>
+        </label>
+        <label>Message<textarea name="message" placeholder="Write your message here..."></textarea></label>
+        <button class="btn btn-primary" type="submit">Send</button>
+        <p style="color:var(--muted);font-size:.85rem">This is a local demo form. To receive messages, connect it to Formspree or Netlify Forms (free).</p>
+      </form>
+
+      <h2>Suggest a source</h2>
+      <p>If you are a developer with an official feed that permits automated access, suggest it and we will review it for inclusion in <code>scripts/sources.json</code>.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><strong>DroidZone</strong> — <span data-i18n="footerNote">البيانات من F-Droid وGitHub. لا تُستضاف هنا ملفات APK.</span></div>
+      <div><a href="index.html" data-i18n="home">الرئيسية</a> · <a href="apps.html" data-i18n="apps">التطبيقات</a> · <a href="games.html" data-i18n="games">الألعاب</a></div>
+    </div>
+    <div class="footer-links">
+      <a href="about.html" data-i18n="about">من نحن</a>
+      <a href="contact.html" class="active" data-i18n="contact">اتصل بنا</a>
+      <a href="privacy.html" data-i18n="privacy">سياسة الخصوصية</a>
+      <a href="terms.html" data-i18n="terms">الشروط والأحكام</a>
+      <a href="disclaimer.html" data-i18n="disclaimer">إخلاء المسؤولية</a>
+      <a href="dmca.html" data-i18n="dmca">DMCA</a>
+    </div>
+    <div class="footer-copy">© 2026 DroidZone — <span data-i18n="allRights">جميع الحقوق محفوظة.</span></div>
+  </div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
