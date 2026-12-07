@@ -59,6 +59,7 @@
       gamesMeta: 'Browse Android games on DroidZone — automatically updated from F-Droid and GitHub.',
       about: 'About', contact: 'Contact', privacy: 'Privacy', terms: 'Terms', disclaimer: 'Disclaimer', dmca: 'DMCA',
       allRights: 'All rights reserved.',
+      directApk: 'Direct .apk',
     },
     ar: {
       dir: 'rtl', lang: 'ar',
@@ -114,6 +115,7 @@
       gamesMeta: 'تصفح ألعاب أندرويد على DroidZone — تُحدَّث تلقائيًا من F-Droid وGitHub.',
       about: 'من نحن', contact: 'اتصل بنا', privacy: 'سياسة الخصوصية', terms: 'الشروط والأحكام', disclaimer: 'إخلاء المسؤولية', dmca: 'DMCA',
       allRights: 'جميع الحقوق محفوظة.',
+      directApk: 'تحميل مباشر .apk',
     }
   };
 
@@ -396,6 +398,7 @@
         '<div class="dev">' + esc(item.developer || '') + ' · ' + esc(item.category || '') + '</div>' +
         '<div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap">' +
           (item.storeUrl ? '<a class="btn btn-primary" href="' + esc(item.storeUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(t('officialSource')) + ' ↗</a>' : '') +
+          (item.downloadUrl ? '<a class="btn" href="' + esc(item.downloadUrl) + '" target="_blank" rel="noopener noreferrer" download>' + esc(t('directApk')) + ' ⬇</a>' : '') +
           (item.sourceUrl && item.sourceUrl !== item.storeUrl ? '<a class="btn" href="' + esc(item.sourceUrl) + '" target="_blank" rel="noopener noreferrer">' + esc(t('source')) + '</a>' : '') +
         '</div></div>' +
       '</div>' +

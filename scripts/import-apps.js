@@ -380,6 +380,10 @@ function normalizeFdroidEntry(packageName, pkg, cfg, maxScreenshots = 6) {
   const updatedMs = Number(metadata.lastUpdated || ver?.added || 0);
   const updatedAt = updatedMs > 0 ? new Date(updatedMs).toISOString() : '';
   const pageUrl = (cfg.pageUrlTemplate || 'https://f-droid.org/packages/{package}/').replace('{package}', encodeURIComponent(packageName));
+  const apkFileName = String(ver?.file?.name || '').trim();
+  const directApkUrl = (apkFileName && cfg.repoBaseUrl)
+    ? `${cfg.repoBaseUrl.replace(/\/$/, '')}/${apkFileName.replace(/^\//, '')}`
+    : null;
   const record = {
     id: slugify(packageName, `fdroid-${shortHash(packageName)}`),
     packageName,
@@ -398,7 +402,7 @@ function normalizeFdroidEntry(packageName, pkg, cfg, maxScreenshots = 6) {
     sourceName: 'F-Droid',
     sourceUrl: pageUrl,
     storeUrl: pageUrl,
-    downloadUrl: null,
+    downloadUrl: (directApkUrl && isValidUrl(directApkUrl)) ? directApkUrl : null,
     downloadPermission: 'unknown',
     contentType,
     featured: false,
@@ -468,7 +472,7 @@ function normalizeGithubEntry(repo, release, hint) {
   }
   const version = String(release?.tag_name || '').replace(/^v/, '').trim();
   const assets = Array.isArray(release?.assets) ? release.assets : [];
-  const apkAsset = assets.find((a) => /\.apk$/i.test(a.name || ''));
+  const apkAsset = assets.find((a) => /\.apk$/i.test((a && (a.name || a.browser_download_url)) || ''));
   const fileSize = apkAsset?.size ? humanSize(apkAsset.size) : '';
   const updatedAt = release?.published_at || repo?.updated_at || '';
   const record = {
@@ -489,7 +493,7 @@ function normalizeGithubEntry(repo, release, hint) {
     sourceName: 'GitHub',
     sourceUrl: repo?.html_url || '',
     storeUrl: repo?.html_url || '',
-    downloadUrl: null,
+    downloadUrl: (apkAsset?.browser_download_url && isValidUrl(apkAsset.browser_download_url)) ? apkAsset.browser_download_url : null,
     downloadPermission: 'unknown',
     contentType,
     featured: false,
