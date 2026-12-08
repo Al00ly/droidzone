@@ -1,16 +1,16 @@
 {
-  "lastSuccessfulImport": "2026-12-07T07:25:56.503Z",
-  "totalApps": 5592,
-  "totalGames": 433,
-  "added": 0,
-  "updated": 110,
-  "skipped": 6385,
-  "errors": 1,
+  "lastSuccessfulImport": "2026-12-08T15:35:32.456Z",
+  "totalApps": 5601,
+  "totalGames": 436,
+  "added": 14,
+  "updated": 254,
+  "skipped": 6254,
+  "errors": 0,
   "sources": [
     {
       "name": "F-Droid",
       "status": "ok",
-      "count": 5094,
+      "count": 5103,
       "message": ""
     },
     {
@@ -21,9 +21,9 @@
     },
     {
       "name": "GitHub",
-      "status": "error",
-      "count": 0,
-      "message": "GitHub source failed for all repos: TeamNewPipe/NewPipe: GitHub rate limit for https://api.github.com/repos/TeamNewPipe/NewPipe (resets in 1317s); AntennaPod/AntennaPod: GitHub rate limit for https://api.github.com/repos/AntennaPod/AntennaPod (resets in 1311s); briar/briar: GitHub rate limit for https://api.github.com/repos/briar/briar (resets in 1305s); termux/termux-app: GitHub rate limit for https://api.github.com/repos/termux/termux-app (resets in 1299s); videolan/vlc-android: GitHub rate li"
+      "status": "ok",
+      "count": 18,
+      "message": ""
     },
     {
       "name": "F-Droid Archive",
@@ -38,5 +38,5 @@
       "message": "Disabled in sources.json"
     }
   ],
-  "generatedAt": "2026-12-07T07:25:56.503Z"
+  "generatedAt": "2026-12-08T15:35:32.456Z"
 }
