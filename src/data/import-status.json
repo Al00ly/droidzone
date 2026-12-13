@@ -1,10 +1,10 @@
 {
-  "lastSuccessfulImport": "2026-12-12T19:44:57.105Z",
+  "lastSuccessfulImport": "2026-12-13T19:11:33.790Z",
   "totalApps": 5614,
   "totalGames": 437,
   "added": 0,
-  "updated": 11,
-  "skipped": 6528,
+  "updated": 17,
+  "skipped": 6522,
   "errors": 0,
   "sources": [
     {
@@ -38,5 +38,5 @@
       "message": "Disabled in sources.json"
     }
   ],
-  "generatedAt": "2026-12-12T19:44:57.105Z"
+  "generatedAt": "2026-12-13T19:11:33.790Z"
 }
