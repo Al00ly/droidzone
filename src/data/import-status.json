@@ -1,23 +1,23 @@
 {
-  "lastSuccessfulImport": "2026-12-16T15:28:06.481Z",
-  "totalApps": 5637,
-  "totalGames": 443,
-  "added": 0,
-  "updated": 2,
-  "skipped": 6567,
-  "errors": 0,
+  "lastSuccessfulImport": "2026-12-17T11:00:37.290Z",
+  "totalApps": 5643,
+  "totalGames": 444,
+  "added": 7,
+  "updated": 307,
+  "skipped": 4856,
+  "errors": 1,
   "sources": [
     {
       "name": "F-Droid",
       "status": "ok",
-      "count": 5145,
+      "count": 5152,
       "message": ""
     },
     {
       "name": "IzzyOnDroid",
-      "status": "ok",
-      "count": 923,
-      "message": ""
+      "status": "error",
+      "count": 0,
+      "message": "fetch failed"
     },
     {
       "name": "GitHub",
@@ -38,5 +38,5 @@
       "message": "Disabled in sources.json"
     }
   ],
-  "generatedAt": "2026-12-16T15:28:06.481Z"
+  "generatedAt": "2026-12-17T11:00:37.290Z"
 }
