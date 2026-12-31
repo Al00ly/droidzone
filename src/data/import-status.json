@@ -1,16 +1,16 @@
 {
-  "lastSuccessfulImport": "2026-12-30T11:57:10.960Z",
-  "totalApps": 5703,
+  "lastSuccessfulImport": "2026-12-31T12:25:39.440Z",
+  "totalApps": 5750,
   "totalGames": 453,
-  "added": 0,
-  "updated": 10,
-  "skipped": 6635,
+  "added": 47,
+  "updated": 235,
+  "skipped": 6410,
   "errors": 0,
   "sources": [
     {
       "name": "F-Droid",
       "status": "ok",
-      "count": 5221,
+      "count": 5268,
       "message": ""
     },
     {
@@ -38,5 +38,5 @@
       "message": "Disabled in sources.json"
     }
   ],
-  "generatedAt": "2026-12-30T11:57:10.960Z"
+  "generatedAt": "2026-12-31T12:25:39.440Z"
 }
